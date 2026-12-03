@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T18:30:29.305Z",
+  "updatedAt": "2026-12-03T06:23:01.284Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "598fbd6160df2138",
+  "fingerprint": "b3c90281f279d0bf",
   "lines": [
     {
       "id": "M3",
@@ -25,8 +25,8 @@
       "id": "T16",
       "name": "Tram 16",
       "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
+      "note": "Tram 16: devia e cambia capolinea",
+      "noteEn": "Tram 16: service changes"
     },
     {
       "id": "T166",
@@ -46,8 +46,8 @@
       "id": "T31",
       "name": "Tram 31",
       "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
+      "note": "Tram 31: sono sospese le corse notturne per Lagosta",
+      "noteEn": "Tram 31: night service to Lagosta is suspended"
     },
     {
       "id": "T4",
@@ -148,10 +148,32 @@
       "bodyEn": "The works of the Municipality of Milan and MM continue for the construction of the northern tramway. We will update this page with the changes related to the next phases of the works. Trams will be running between the Tremelloni/Anassagora and Testi/Santa Marcellina (the stop located after via Smith). The service is suspended at the Quartiere Adriano and between Testi/Santa Marcellina and piazzale Lagosta terminus: • For the M1 Precotto station: take bus 86 or 86/. • For the M2 Crescenzago station: take bus 86, 86/, or bus 56."
     },
     {
+      "id": "69104ec87876",
+      "severity": "warning",
+      "titleIt": "Tram 31: sono sospese le corse notturne per Lagosta",
+      "bodyIt": "Continuano i lavori del Comune di Milano e di MM per la costruzione della metrotranvia nord. Aggiorneremo questa pagina con i cambiamenti legati alle prossime fasi dei lavori. Fino al termine dei lavori in viale Fulvio Testi Dopo la mezzanotte, i tram sono sospesi tra piazzale Lagosta e Bicocca . Tra Ca’ Granda e Marche considerate il tram 5. Da lunedì 16 fino a giovedì 19 novembre Dopo le 21:30 , i tram sono sostituiti dal bus B31 tra Bignami e Cinisello . Percorso e fermate a questa pagina .",
+      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram31dal1°lugliosonosospeselecorsenotturneperLagosta.aspx",
+      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Tram31startingfromJuly1st,nightservicetoLagostaissuspended.aspx",
+      "pubDate": "Thu, 25 Jun 2026 08:17:54 GMT",
+      "titleEn": "Tram 31: night service to Lagosta is suspended",
+      "bodyEn": "The Municipality of Milan and MM are continuing construction work for the North Metrotranvia. We will update this page with changes related to the next phases of the work. After midnight, tram 31 is suspended between piazzale Lagosta and Bicocca . Between Ca’ Granda and Marche, you can use tram 5 instead."
+    },
+    {
+      "id": "57e7f2403540",
+      "severity": "warning",
+      "titleIt": "Tram 16: devia e cambia capolinea",
+      "bodyIt": "version Continuano i lavori del Comune di Milano e di MM per la costruzione della nuova corsia preferenziale dei filobus nella zona di viale Umbria e via Comelico. Il 16 cambia servizio fino alla fine dell’anno. Il 16 fa servizio tra San Siro e via Lamarmora Da via Lamarmora, i tram poi deviano in viale Monte Nero. Passano da piazza Cinque Giornate, corso XXII Marzo, piazza Emilia, viale Umbria, piazzale Martini. Fanno le stesse fermate del tram 12 fino al capolinea Molise. Da lì ripartono verso San Siro sullo stesso percorso. Tra via Cadore e via Monte Velino i tram sono sostituiti dai bus B1",
+      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram16deviaecambiacapolineadal31agosto.aspx",
+      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Tram16changeofservicefromAugust31.aspx",
+      "pubDate": "Fri, 28 Aug 2026 06:44:50 GMT",
+      "titleEn": "Tram 16: service changes",
+      "bodyEn": "There are road works for the construction of the new lane for trolleybuses in viale Umbria. Tram 16 will change service until the end of the year. From via Lamarmora, trams divert on viale Monte Nero. Then they run on piazza Cinque Giornate, corso XXIII Marzo, piazza Emilia, viale Umbria, piazzale Martini. They stop at the same stops as tram 12 until Molise terminus. From Molise they return to the stadium on the same route. Alight at the tram 16 stop of corso XXII Marzo/Cadore and take the bus B16 towards Monte Velino on via Cadore, at the same stop as bus 66. Take the bus B16 on via Varsavia "
+    },
+    {
       "id": "01c77c092d65",
       "severity": "warning",
       "titleIt": "Bus 65 e NM3: cambiano servizio durante la riqualificazione di Porta Romana",
-      "bodyIt": "È in programma l’inizio del cantiere di riqualificazione in corso di Porta Romana, tra via Caldara e via Lamarmora. I lavori dureranno circa sette mesi. Da lunedì 30 novembre la linea 65 cambia servizio. Da mercoledì 9 dicembre la fermata di Crocetta della NM3 si sposta. Bus 65 - Dal 30 novembre non fa servizio tra Porta Romana e il centro Verso Porta Romana i bus fanno normale servizio fino alla fermata di corso Lodi, prima di piazzale Medaglie D’Oro. Poi, invece di continuare verso il centro da corso di Porta Romana, tornano indietro e fanno capolinea come al solito in corso Lodi 2, dopo pia",
+      "bodyIt": "Lunedì 30 novembre è iniziato il cantiere di riqualificazione in corso di Porta Romana, tra via Caldara e via Lamarmora. I lavori dureranno circa sette mesi. La linea 65 cambia servizio. Da mercoledì 9 dicembre la fermata di Crocetta della NM3 si sposta. Bus 65 - Non fa servizio tra Porta Romana e il centro Verso Porta Romana i bus fanno normale servizio fino alla fermata di corso Lodi, prima di piazzale Medaglie D’Oro. Poi, invece di continuare verso il centro da corso di Porta Romana, tornano indietro e fanno capolinea come al solito in corso Lodi 2, dopo piazza Medaglie D’Oro (Porta Romana ",
       "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus65eNM3deviazionidal3011.aspx",
       "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Bus65andNM3divertedfrom3011.aspx",
       "pubDate": "Thu, 26 Nov 2026 08:12:03 GMT",
