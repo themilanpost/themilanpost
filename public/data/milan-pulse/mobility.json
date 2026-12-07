@@ -1,19 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:23:01.284Z",
+  "updatedAt": "2026-12-07T18:36:04.947Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "b3c90281f279d0bf",
+  "fingerprint": "5f8a3a30b8d445ac",
   "lines": [
-    {
-      "id": "M3",
-      "name": "Linea M3 (Gialla)",
-      "status": "warning",
-      "note": "Nuove scale mobili su M3: impianti fuori servizio durante i cantieri",
-      "noteEn": "Accessibility improvements on the M3 line: escalators temporarily out of service"
-    },
     {
       "id": "B65",
       "name": "Bus 65",
@@ -115,17 +108,6 @@
   ],
   "alerts": [
     {
-      "id": "7a61a27908ef",
-      "severity": "warning",
-      "titleIt": "Nuove scale mobili su M3: impianti fuori servizio durante i cantieri",
-      "bodyIt": "Stiamo sostituendo le scale mobili della M3 arrivate a fine vita, per garantire l’accessibilità della linea nei prossimi anni. Ci scusiamo per i disagi: durante i cantieri le scale di alcune stazioni sono fuori servizio (le stazioni sono aperte e i treni fermano come al solito). Stazioni con alcune scale mobili fuori servizio Maciachini : sono fuori servizio 2 scale mobili fino a metà dicembre e altre 2 fino a fine dicembre. Ascensori e montascale in tempo reale Controllate il funzionamento degli ascensori e dei montascale di tutte le stazioni da questa pagina o sulla nostra app. Per informazi",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/NuoviascensoriescalemobilisuM3.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/AccessibilityimprovementsonM3linereplacementworks.aspx",
-      "pubDate": "Thu, 28 Nov 2024 14:49:30 GMT",
-      "titleEn": "Accessibility improvements on the M3 line: escalators temporarily out of service",
-      "bodyEn": "We are installing new escalators to ensure the M3 line remains accessible to all passengers. We apologize for any inconvenience this may cause to your journey. Please note: during replacement works, escalators in some stations are out of service (the stations remain open and trains stop as usual). For real-time information about disruptions affecting lifts and stairlifts, please check our app or visit this page . You can also call 02 48 607 607 and press 1 for information about accessible options and to plan a step-free journey."
-    },
-    {
       "id": "0c8f2c633884",
       "severity": "warning",
       "titleIt": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
@@ -179,6 +161,17 @@
       "pubDate": "Thu, 26 Nov 2026 08:12:03 GMT",
       "titleEn": "Buses 65 and NM3: service changes from 30/11",
       "bodyEn": "Starting Monday, 30 November, bus route 65 will be diverted. From 9 December , the NM3 Crocetta stop will be moved. This is due to redevelopment work on corso di Porta Romana. Towards Porta Romana, buses run their regular route up to the corso Lodi stop (just before piazzale Medaglie d'Oro). From there, instead of continuing into the city center via Corso di Porta Romana, they turn back and terminate as usual at corso Lodi 2, after piazzale Medaglie d'Oro (Porta Romana M3). Towards Abbiategrasso , buses do not change service. They depart as always from the terminus of Corso Lodi 2 (Porta Roman"
+    },
+    {
+      "id": "eaec6cc87fe3",
+      "severity": "warning",
+      "titleIt": "Sant’Ambrogio e Immacolata: servizi potenziati, orari e deviazioni",
+      "bodyIt": "Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città. E la M2 chiude più tardi per il concerto de Il Volo al Forum di Assago . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più treni. La M4 e la M5 seguono l’orario dei giorni festivi. Lunedì sera la M2 chiude più tardi per il concerto d",
+      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Sant’AmbrogioeImmacolataservizipotenziati,orariedeviazioni.aspx",
+      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Sant%27AmbrogioandImmacolataenhancedservices,timetablesanddiversions.aspx",
+      "pubDate": "Mon, 30 Nov 2026 08:07:00 GMT",
+      "titleEn": "Sant&#39;Ambrogio and Immacolata: enhanced services, timetables and diversions",
+      "bodyEn": "From Saturday 5 to Sunday 13 December, M1 services will be increased to help visitors reach Artigiano in Fiera, that will take place in Rho. During the weekend of Sant'Ambrogio, additional trains will also run on M2 and M3 to make travelling around the city easier. And M2 will run later than usual for Il Volo’s concert at the Unipol Forum in Assago. In this guide you will find everything you need to know about our services. In Milan, you can enter the metro and board buses, trams, and trolleybuses with credit cards, debit cards, smartphones or smartwatches . Learn more ."
     }
   ]
 }
