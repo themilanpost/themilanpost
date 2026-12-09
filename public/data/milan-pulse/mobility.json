@@ -1,18 +1,25 @@
 {
-  "updatedAt": "2026-12-07T18:36:04.947Z",
+  "updatedAt": "2026-12-09T20:02:41.335Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "5f8a3a30b8d445ac",
+  "fingerprint": "c7ca3de0469c6418",
   "lines": [
     {
-      "id": "B65",
-      "name": "Bus 65",
+      "id": "M1",
+      "name": "Linea M1 (Rossa)",
       "status": "warning",
-      "note": "Bus 65 e NM3: cambiano servizio durante la riqualificazione di Porta Romana",
-      "noteEn": "Buses 65 and NM3: service changes from 30/11"
+      "note": "Milan-Sunderland: M1 e M5 chiudono più tardi, alcuni tram e bus cambiano servizio",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
+    },
+    {
+      "id": "M5",
+      "name": "Linea M5 (Lilla)",
+      "status": "warning",
+      "note": "Milan-Sunderland: M1 e M5 chiudono più tardi, alcuni tram e bus cambiano servizio",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     },
     {
       "id": "T16",
@@ -20,125 +27,19 @@
       "status": "warning",
       "note": "Tram 16: devia e cambia capolinea",
       "noteEn": "Tram 16: service changes"
-    },
-    {
-      "id": "T166",
-      "name": "Tram 166",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T172",
-      "name": "Tram 172",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T31",
-      "name": "Tram 31",
-      "status": "warning",
-      "note": "Tram 31: sono sospese le corse notturne per Lagosta",
-      "noteEn": "Tram 31: night service to Lagosta is suspended"
-    },
-    {
-      "id": "T4",
-      "name": "Tram 4",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T42",
-      "name": "Tram 42",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T51",
-      "name": "Tram 51",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T52",
-      "name": "Tram 52",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T65",
-      "name": "Tram 65",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T7",
-      "name": "Tram 7",
-      "status": "warning",
-      "note": "Tram 7: cambiamenti del servizio",
-      "noteEn": "Tram 7: service changes"
-    },
-    {
-      "id": "T83",
-      "name": "Tram 83",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T86",
-      "name": "Tram 86",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T92",
-      "name": "Tram 92",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
     }
   ],
   "alerts": [
     {
-      "id": "0c8f2c633884",
+      "id": "eefc01fc166d",
       "severity": "warning",
-      "titleIt": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "bodyIt": "È in corso la riqualificazione di diverse zone della città. I lavori riguardano il rinnovo di strade, acquedotto, fognature, rete elettrica e binari dei tram. Continuano anche i lavori del Comune di Milano e MM per la costruzione della nuova metrotranvia a nord della città e della nuova corsia preferenziale dei filobus in viale Umbria e via Comelico. Linee 4, B4, 42, 51, 52, 83, 166 e 172 Tram 7 Tram 16 Tram 31 Bus 65 e NM3 Bus 86 Filobus 92",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Riqualificazioneurbanadeviazioniecambiamentidelservizio.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/UrbanRedevelopmentdiversionsandservicechanges.aspx",
-      "pubDate": "Fri, 20 Feb 2026 12:00:43 GMT",
-      "titleEn": "Urban Redevelopment: diversions and service changes",
-      "bodyEn": "The redevelopment works on via Correnti and via Ornato are underway. The project involves the renewal of roads, the water supply system, the sewers and the tram tracks. There are also construction works for the new metrotram North of the city and the new trolleybus lane on viale Umbria and via Comelico."
-    },
-    {
-      "id": "de5a310e1f83",
-      "severity": "warning",
-      "titleIt": "Tram 7: cambiamenti del servizio",
-      "bodyIt": "Continuano i lavori del Comune di Milano e di MM per la costruzione della metrotranvia nord. Aggiorneremo questa pagina con i cambiamenti legati alle prossime fasi dei lavori. Il servizio fino al termine dei cantieri al Quartiere Adriano e in viale Fulvio Testi I tram fanno servizio tra le fermate Tremelloni/Anassagora e Testi/Santa Marcellina. Sono sospese le fermate al Quartiere Adriano e tra Testi/Marcellina e il capolinea Lagosta: Tremelloni/Gassman Tremelloni/Tognazzi Adriano/Lussu Adriano/Vipiteno Testi Pianell Ca Granda M5 viale Testi /via Dolcebuono Istria M5 viale Zara/via Laurana Mar",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram7dal9marzoèsospesonelquartiereAdriano.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Tram7noserviceinQuartiereAdrianofromMarch9.aspx",
-      "pubDate": "Fri, 06 Mar 2026 12:14:23 GMT",
-      "titleEn": "Tram 7: service changes",
-      "bodyEn": "The works of the Municipality of Milan and MM continue for the construction of the northern tramway. We will update this page with the changes related to the next phases of the works. Trams will be running between the Tremelloni/Anassagora and Testi/Santa Marcellina (the stop located after via Smith). The service is suspended at the Quartiere Adriano and between Testi/Santa Marcellina and piazzale Lagosta terminus: • For the M1 Precotto station: take bus 86 or 86/. • For the M2 Crescenzago station: take bus 86, 86/, or bus 56."
-    },
-    {
-      "id": "69104ec87876",
-      "severity": "warning",
-      "titleIt": "Tram 31: sono sospese le corse notturne per Lagosta",
-      "bodyIt": "Continuano i lavori del Comune di Milano e di MM per la costruzione della metrotranvia nord. Aggiorneremo questa pagina con i cambiamenti legati alle prossime fasi dei lavori. Fino al termine dei lavori in viale Fulvio Testi Dopo la mezzanotte, i tram sono sospesi tra piazzale Lagosta e Bicocca . Tra Ca’ Granda e Marche considerate il tram 5. Da lunedì 16 fino a giovedì 19 novembre Dopo le 21:30 , i tram sono sostituiti dal bus B31 tra Bignami e Cinisello . Percorso e fermate a questa pagina .",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram31dal1°lugliosonosospeselecorsenotturneperLagosta.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Tram31startingfromJuly1st,nightservicetoLagostaissuspended.aspx",
-      "pubDate": "Thu, 25 Jun 2026 08:17:54 GMT",
-      "titleEn": "Tram 31: night service to Lagosta is suspended",
-      "bodyEn": "The Municipality of Milan and MM are continuing construction work for the North Metrotranvia. We will update this page with changes related to the next phases of the work. After midnight, tram 31 is suspended between piazzale Lagosta and Bicocca . Between Ca’ Granda and Marche, you can use tram 5 instead."
+      "titleIt": "Milan-Sunderland: M1 e M5 chiudono più tardi, alcuni tram e bus cambiano servizio",
+      "bodyIt": "Giovedì 10 dicembre, alle 21 si gioca Milan - Sunderland. M5 e M1 (da Lotto verso Sesto) chiudono più tardi. Alcuni tram e bus cambiano servizio prima, durante e dopo la partita. M1 (da Lotto verso Sesto) e M5 chiudono più tardi M1 . Treni in servizio da Lotto verso Sesto (non al contrario). Ultima partenza da Lotto all'1 . M5 . Treni in servizio tra San Siro Stadio e Bignami. Ultima partenza all'1 dai capolinea. Chiudono invece al solito orario le linee M2, M3, M4 e le tratte M1 Pagano-Bisceglie, Lotto-Rho e Sesto &gt; Lotto. Cambiare a Lotto tra M1 e M5 Durante lo spostamento dei tifosi, il ",
+      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/DeviazioniSanSiro.aspx",
+      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/footballmatchservice.aspx",
+      "pubDate": "Wed, 21 Feb 2024 18:10:06 GMT",
+      "titleEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service",
+      "bodyEn": "On Thursday, December 10, M5 and M1 (from Lotto to Sesto) close later. Some trams and buses change service before, during, and after the match. At the disposal of the public security authorities, we will close the M5 stations of Ippodromo and Segesta at the end of the match. On the way out of the stadium, use the M5 stations of San Siro Stadio and Lotto, or walk to the M1 Lotto station in 15 minutes. For reasons of public order, the direct corridor to change between the M1 and M5 lines may be closed. For a change, exit the Turnstiles of one line and re-enter those of the other: the same ticket"
     },
     {
       "id": "57e7f2403540",
@@ -150,28 +51,6 @@
       "pubDate": "Fri, 28 Aug 2026 06:44:50 GMT",
       "titleEn": "Tram 16: service changes",
       "bodyEn": "There are road works for the construction of the new lane for trolleybuses in viale Umbria. Tram 16 will change service until the end of the year. From via Lamarmora, trams divert on viale Monte Nero. Then they run on piazza Cinque Giornate, corso XXIII Marzo, piazza Emilia, viale Umbria, piazzale Martini. They stop at the same stops as tram 12 until Molise terminus. From Molise they return to the stadium on the same route. Alight at the tram 16 stop of corso XXII Marzo/Cadore and take the bus B16 towards Monte Velino on via Cadore, at the same stop as bus 66. Take the bus B16 on via Varsavia "
-    },
-    {
-      "id": "01c77c092d65",
-      "severity": "warning",
-      "titleIt": "Bus 65 e NM3: cambiano servizio durante la riqualificazione di Porta Romana",
-      "bodyIt": "Lunedì 30 novembre è iniziato il cantiere di riqualificazione in corso di Porta Romana, tra via Caldara e via Lamarmora. I lavori dureranno circa sette mesi. La linea 65 cambia servizio. Da mercoledì 9 dicembre la fermata di Crocetta della NM3 si sposta. Bus 65 - Non fa servizio tra Porta Romana e il centro Verso Porta Romana i bus fanno normale servizio fino alla fermata di corso Lodi, prima di piazzale Medaglie D’Oro. Poi, invece di continuare verso il centro da corso di Porta Romana, tornano indietro e fanno capolinea come al solito in corso Lodi 2, dopo piazza Medaglie D’Oro (Porta Romana ",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Bus65eNM3deviazionidal3011.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Bus65andNM3divertedfrom3011.aspx",
-      "pubDate": "Thu, 26 Nov 2026 08:12:03 GMT",
-      "titleEn": "Buses 65 and NM3: service changes from 30/11",
-      "bodyEn": "Starting Monday, 30 November, bus route 65 will be diverted. From 9 December , the NM3 Crocetta stop will be moved. This is due to redevelopment work on corso di Porta Romana. Towards Porta Romana, buses run their regular route up to the corso Lodi stop (just before piazzale Medaglie d'Oro). From there, instead of continuing into the city center via Corso di Porta Romana, they turn back and terminate as usual at corso Lodi 2, after piazzale Medaglie d'Oro (Porta Romana M3). Towards Abbiategrasso , buses do not change service. They depart as always from the terminus of Corso Lodi 2 (Porta Roman"
-    },
-    {
-      "id": "eaec6cc87fe3",
-      "severity": "warning",
-      "titleIt": "Sant’Ambrogio e Immacolata: servizi potenziati, orari e deviazioni",
-      "bodyIt": "Da sabato 5 a domenica 13 dicembre la M1 è potenziata per raggiungere l’Artigiano in Fiera in programma a Rho. Nel fine settimana di Sant’Ambrogio anche sulla M2 e sulla M3 viaggiano più treni per facilitare gli spostamenti in città. E la M2 chiude più tardi per il concerto de Il Volo al Forum di Assago . In questa guida trovate tutto quello che c’è da sapere sui nostri servizi. Orari delle metropolitane Lunedì 7 e martedì 8 dicembre la M1 segue l’orario del sabato, rinforzato con più treni. La M4 e la M5 seguono l’orario dei giorni festivi. Lunedì sera la M2 chiude più tardi per il concerto d",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Sant’AmbrogioeImmacolataservizipotenziati,orariedeviazioni.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Sant%27AmbrogioandImmacolataenhancedservices,timetablesanddiversions.aspx",
-      "pubDate": "Mon, 30 Nov 2026 08:07:00 GMT",
-      "titleEn": "Sant&#39;Ambrogio and Immacolata: enhanced services, timetables and diversions",
-      "bodyEn": "From Saturday 5 to Sunday 13 December, M1 services will be increased to help visitors reach Artigiano in Fiera, that will take place in Rho. During the weekend of Sant'Ambrogio, additional trains will also run on M2 and M3 to make travelling around the city easier. And M2 will run later than usual for Il Volo’s concert at the Unipol Forum in Assago. In this guide you will find everything you need to know about our services. In Milan, you can enter the metro and board buses, trams, and trolleybuses with credit cards, debit cards, smartphones or smartwatches . Learn more ."
     }
   ]
 }
