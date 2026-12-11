@@ -1,40 +1,61 @@
 {
-  "updatedAt": "2026-12-09T20:02:41.335Z",
+  "updatedAt": "2026-12-11T22:57:08.437Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "c7ca3de0469c6418",
+  "fingerprint": "81447bfb50606616",
   "lines": [
-    {
-      "id": "M1",
-      "name": "Linea M1 (Rossa)",
-      "status": "warning",
-      "note": "Milan-Sunderland: M1 e M5 chiudono più tardi, alcuni tram e bus cambiano servizio",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
-      "id": "M5",
-      "name": "Linea M5 (Lilla)",
-      "status": "warning",
-      "note": "Milan-Sunderland: M1 e M5 chiudono più tardi, alcuni tram e bus cambiano servizio",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
     {
       "id": "T16",
       "name": "Tram 16",
       "status": "warning",
       "note": "Tram 16: devia e cambia capolinea",
       "noteEn": "Tram 16: service changes"
+    },
+    {
+      "id": "T49",
+      "name": "Tram 49",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
+    },
+    {
+      "id": "T64",
+      "name": "Tram 64",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
+    },
+    {
+      "id": "T78",
+      "name": "Tram 78",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
+    },
+    {
+      "id": "T80",
+      "name": "Tram 80",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
+    },
+    {
+      "id": "T98",
+      "name": "Tram 98",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     }
   ],
   "alerts": [
     {
       "id": "eefc01fc166d",
       "severity": "warning",
-      "titleIt": "Milan-Sunderland: M1 e M5 chiudono più tardi, alcuni tram e bus cambiano servizio",
-      "bodyIt": "Giovedì 10 dicembre, alle 21 si gioca Milan - Sunderland. M5 e M1 (da Lotto verso Sesto) chiudono più tardi. Alcuni tram e bus cambiano servizio prima, durante e dopo la partita. M1 (da Lotto verso Sesto) e M5 chiudono più tardi M1 . Treni in servizio da Lotto verso Sesto (non al contrario). Ultima partenza da Lotto all'1 . M5 . Treni in servizio tra San Siro Stadio e Bignami. Ultima partenza all'1 dai capolinea. Chiudono invece al solito orario le linee M2, M3, M4 e le tratte M1 Pagano-Bisceglie, Lotto-Rho e Sesto &gt; Lotto. Cambiare a Lotto tra M1 e M5 Durante lo spostamento dei tifosi, il ",
+      "titleIt": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
+      "bodyIt": "Domenica 13 dicembre, alle ore 15, si gioca Inter - Torino a San Siro. Alcune linee cambiano servizio prima, durante e dopo la partita. Tram e bus deviati Linea 16 Da due ore prima fino all’inizio della partita, i tram fanno capolinea a San Siro Stadio come al solito, ma saltano al fermata prima (quella di piazza Axum). Durante la partita i tram partono da via Dessié. A fine partita, per un’ora circa, i tram partono dal normale capolinea di San Siro Stadio, ma saltano la fermata dopo (quella di via Dessié). Linea 49 A partire da due ore prima fino al termine della partita , i bus deviano nelle",
       "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/DeviazioniSanSiro.aspx",
       "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/footballmatchservice.aspx",
       "pubDate": "Wed, 21 Feb 2024 18:10:06 GMT",
