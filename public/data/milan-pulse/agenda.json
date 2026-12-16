@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T00:43:22.333Z",
+  "updatedAt": "2026-12-16T16:45:28.903Z",
   "live": true,
   "range": {
-    "from": "2026-12-15",
-    "to": "2026-12-22"
+    "from": "2026-12-16",
+    "to": "2026-12-23"
   },
   "sources": [
     {
@@ -16,144 +16,11 @@
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-15T00:43:22.333Z"
+      "updatedAt": "2026-12-16T16:45:28.903Z"
     }
   ],
-  "count": 71,
+  "count": 67,
   "events": [
-    {
-      "id": "dice-6b1c2ba2d8697c00017a75e1",
-      "title": "DMITRIJ ŠOSTAKOVIČ. 120 anni dalla nascita",
-      "titleIt": "DMITRIJ ŠOSTAKOVIČ. 120 anni dalla nascita",
-      "start": "2026-12-15T19:00:00+01:00",
-      "end": "2026-12-15T23:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Magazzino Musica",
-      "free": true,
-      "url": "https://dice.fm/event/6b1c2ba2d8697c00017a75e1",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6aea2ba153eca80001eeb2e4",
-      "title": "Labrutepoque Ground - SIBA",
-      "titleIt": "Labrutepoque Ground - SIBA",
-      "start": "2026-12-15T19:00:00+01:00",
-      "end": "2026-12-15T23:30:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Labrutepoque",
-      "free": false,
-      "priceFrom": 7,
-      "url": "https://dice.fm/event/6aea2ba153eca80001eeb2e4",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b1293487e037600016aa6a4",
-      "title": "Merry TwisTmas by TWIST COMMUNITY",
-      "titleIt": "Merry TwisTmas by TWIST COMMUNITY",
-      "start": "2026-12-15T19:30:00+01:00",
-      "end": "2026-12-15T23:30:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "BASE Milano",
-      "free": true,
-      "url": "https://dice.fm/event/6b1293487e037600016aa6a4",
-      "source": "dice"
-    },
-    {
-      "id": "eb-2005306093507",
-      "title": "FUORI TEATRO @ Biblioteca Crescenzago",
-      "titleIt": "FUORI TEATRO @ Biblioteca Crescenzago",
-      "start": "2026-12-15T20:00:00+01:00",
-      "end": "2026-12-15T20:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Biblioteca Crescenzago",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/fuori-teatro-biblioteca-crescenzago-tickets-2005306093507",
-      "source": "eventbrite"
-    },
-    {
-      "id": "eb-1992284866667",
-      "title": "OMG - Oh My Gattopardo",
-      "titleIt": "OMG - Oh My Gattopardo",
-      "start": "2026-12-15T20:00:00+01:00",
-      "end": "2026-12-16T20:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Gattopardo Milano",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/omg-oh-my-gattopardo-tickets-1992284866667",
-      "source": "eventbrite"
-    },
-    {
-      "id": "eb-2004946172975",
-      "title": "Aperitivo di Natale Pride Sport Milano",
-      "titleIt": "Aperitivo di Natale Pride Sport Milano",
-      "start": "2026-12-15T20:00:00+01:00",
-      "end": "2026-12-15T20:00:00+01:00",
-      "category": "food",
-      "zone": "Milano",
-      "venue": "NoLoSo",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/biglietti-aperitivo-di-natale-pride-sport-milano-2004946172975",
-      "source": "eventbrite"
-    },
-    {
-      "id": "eb-2002118842353",
-      "title": "A CHRISTMAS CAROL",
-      "titleIt": "A CHRISTMAS CAROL",
-      "start": "2026-12-15T20:00:00+01:00",
-      "end": "2026-12-15T20:00:00+01:00",
-      "category": "culture",
-      "zone": "Milano",
-      "venue": "All Saints’ Anglican Church Milan",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/a-christmas-carol-tickets-2002118842353",
-      "source": "eventbrite"
-    },
-    {
-      "id": "dice-6a01aeabc3d59a000190fcb1",
-      "title": "Chuck Ragan live a Magnolia",
-      "titleIt": "Chuck Ragan live a Magnolia",
-      "start": "2026-12-15T20:00:00+01:00",
-      "end": "2026-12-15T23:30:00+01:00",
-      "category": "music",
-      "zone": "Segrate",
-      "venue": "Circolo Magnolia (Indoor)",
-      "free": false,
-      "priceFrom": 25.99,
-      "url": "https://dice.fm/event/6a01aeabc3d59a000190fcb1",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6ad1048896c5ae00017f52d2",
-      "title": "WINDOWS w/ A Good Year & haloplus+",
-      "titleIt": "WINDOWS w/ A Good Year & haloplus+",
-      "start": "2026-12-15T20:30:00+01:00",
-      "end": "2026-12-15T23:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "ARCI Bellezza",
-      "free": false,
-      "priceFrom": 19.9,
-      "url": "https://dice.fm/event/6ad1048896c5ae00017f52d2",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b17e9dd3baee700015f99f9",
-      "title": "Sessione Sotterranea // Stunk",
-      "titleIt": "Sessione Sotterranea // Stunk",
-      "start": "2026-12-15T21:00:00+01:00",
-      "end": "2026-12-16T01:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Bachelite cLab",
-      "free": true,
-      "url": "https://dice.fm/event/6b17e9dd3baee700015f99f9",
-      "source": "dice"
-    },
     {
       "id": "dice-6b191f1e2725a80001e6718e",
       "title": "Morsi #2 by APE Soundsystem & Celeste",
@@ -229,7 +96,7 @@
       "zone": "Milano",
       "venue": "ARCI Bellezza",
       "free": false,
-      "priceFrom": 19.9,
+      "priceFrom": 21.9,
       "url": "https://dice.fm/event/6acec91ba414130001fe924e",
       "source": "dice"
     },
@@ -460,6 +327,19 @@
       "source": "dice"
     },
     {
+      "id": "dice-6b212ea8392c8f0001988662",
+      "title": "hi-fi dining w/ double, oto (london)",
+      "titleIt": "hi-fi dining w/ double, oto (london)",
+      "start": "2026-12-18T19:00:00+01:00",
+      "end": "2026-12-19T01:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Lost Bar",
+      "free": true,
+      "url": "https://dice.fm/event/6b212ea8392c8f0001988662",
+      "source": "dice"
+    },
+    {
       "id": "dice-6ab43208fb764f000104be6c",
       "title": "HERCULES & LOVE AFFAIR [LIVE]",
       "titleIt": "HERCULES & LOVE AFFAIR [LIVE]",
@@ -469,7 +349,7 @@
       "zone": "Milano",
       "venue": "ARCI Bellezza",
       "free": false,
-      "priceFrom": 24.99,
+      "priceFrom": 26.99,
       "url": "https://dice.fm/event/6ab43208fb764f000104be6c",
       "source": "dice"
     },
@@ -609,6 +489,47 @@
       "source": "dice"
     },
     {
+      "id": "dice-6b1fcbff7b30b200012d852b",
+      "title": "MATTONELLE – SONG CONTEST 18 DICEMBRE | LA FINALE",
+      "titleIt": "MATTONELLE – SONG CONTEST 18 DICEMBRE | LA FINALE",
+      "start": "2026-12-18T22:00:00+01:00",
+      "end": "2026-12-18T23:45:00+01:00",
+      "category": "music",
+      "zone": "Cusano Milanino",
+      "venue": "Circolo Agorà",
+      "free": true,
+      "url": "https://dice.fm/event/6b1fcbff7b30b200012d852b",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b1454057e0376000168974d",
+      "title": "SOUL CIRCUS - Christmas Party",
+      "titleIt": "SOUL CIRCUS - Christmas Party",
+      "start": "2026-12-18T22:00:00+01:00",
+      "end": "2026-12-19T02:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "BIKO",
+      "free": false,
+      "priceFrom": 16.5,
+      "url": "https://dice.fm/event/6b1454057e0376000168974d",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b0f13be6113b40001a0f015",
+      "title": "Heavenfall + Stramonia Live",
+      "titleIt": "Heavenfall + Stramonia Live",
+      "start": "2026-12-18T22:00:00+01:00",
+      "end": "2026-12-19T02:00:00+01:00",
+      "category": "music",
+      "zone": "Varese",
+      "venue": "Magazzini by TuMiTurbi",
+      "free": false,
+      "priceFrom": 11,
+      "url": "https://dice.fm/event/6b0f13be6113b40001a0f015",
+      "source": "dice"
+    },
+    {
       "id": "dice-6b0ee1afb752e0000127bb88",
       "title": "SOLOHIT Dj set di Marco Manini",
       "titleIt": "SOLOHIT Dj set di Marco Manini",
@@ -619,6 +540,20 @@
       "venue": "mare culturale urbano - cascina torrette",
       "free": true,
       "url": "https://dice.fm/event/6b0ee1afb752e0000127bb88",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b217724e566db0001c2abba",
+      "title": "GEN Z - Party ",
+      "titleIt": "GEN Z - Party ",
+      "start": "2026-12-18T23:00:00+01:00",
+      "end": "2026-12-19T05:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Magazzini Generali.",
+      "free": false,
+      "priceFrom": 15,
+      "url": "https://dice.fm/event/6b217724e566db0001c2abba",
       "source": "dice"
     },
     {
@@ -732,8 +667,8 @@
     },
     {
       "id": "dice-6b0d4ddf8bb00200015279b3",
-      "title": "MANIFESTO 1st Anniversary",
-      "titleIt": "MANIFESTO 1st Anniversary",
+      "title": "MANIFESTO \\w Bordello a Parigi",
+      "titleIt": "MANIFESTO \\w Bordello a Parigi",
       "start": "2026-12-19T18:00:00+01:00",
       "end": "2026-12-20T02:00:00+01:00",
       "category": "music",
@@ -742,6 +677,19 @@
       "free": false,
       "priceFrom": 10,
       "url": "https://dice.fm/event/6b0d4ddf8bb00200015279b3",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b11be3f87ead90001239d90",
+      "title": "Parallel Microclubbing - ep. XII / Zehn b2b Tomahs",
+      "titleIt": "Parallel Microclubbing - ep. XII / Zehn b2b Tomahs",
+      "start": "2026-12-19T18:00:00+01:00",
+      "end": "2026-12-20T02:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Bachelite cLab",
+      "free": true,
+      "url": "https://dice.fm/event/6b11be3f87ead90001239d90",
       "source": "dice"
     },
     {
@@ -797,6 +745,19 @@
       "source": "dice"
     },
     {
+      "id": "dice-6afc630ca447b70001b5537c",
+      "title": "Hi-Fi Weekends with DOUBLE. *Free Entry*",
+      "titleIt": "Hi-Fi Weekends with DOUBLE. *Free Entry*",
+      "start": "2026-12-19T22:00:00+01:00",
+      "end": "2026-12-20T03:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Bluesquare Milano",
+      "free": true,
+      "url": "https://dice.fm/event/6afc630ca447b70001b5537c",
+      "source": "dice"
+    },
+    {
       "id": "dice-6b16e1fcac4bbd0001a27722",
       "title": "Duck Dive Christmas Night",
       "titleIt": "Duck Dive Christmas Night",
@@ -811,33 +772,6 @@
       "source": "dice"
     },
     {
-      "id": "dice-6afc630ca447b70001b5537c",
-      "title": "Hi-Fi Weekends with DOUBLE. *Free Entry*",
-      "titleIt": "Hi-Fi Weekends with DOUBLE. *Free Entry*",
-      "start": "2026-12-19T22:00:00+01:00",
-      "end": "2026-12-20T03:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Bluesquare Milano",
-      "free": true,
-      "url": "https://dice.fm/event/6afc630ca447b70001b5537c",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6aeb1d71cb40b60001816d25",
-      "title": "The Cure Night x London Calling - UK Party",
-      "titleIt": "The Cure Night x London Calling - UK Party",
-      "start": "2026-12-19T22:00:00+01:00",
-      "end": "2026-12-20T02:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "ARCI Bellezza",
-      "free": false,
-      "priceFrom": 11.5,
-      "url": "https://dice.fm/event/6aeb1d71cb40b60001816d25",
-      "source": "dice"
-    },
-    {
       "id": "dice-6b05bfc5be1e8f00018a4e5a",
       "title": "NATALE A CASA KHARFI - La festa più nonsense dell’anno | Main room",
       "titleIt": "NATALE A CASA KHARFI - La festa più nonsense dell’anno | Main room",
@@ -848,6 +782,20 @@
       "venue": "Circolo Magnolia (Indoor)",
       "free": true,
       "url": "https://dice.fm/event/6b05bfc5be1e8f00018a4e5a",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b1a8bf643a11c0001bc78d1",
+      "title": "Teatro Amore",
+      "titleIt": "Teatro Amore",
+      "start": "2026-12-19T23:00:00+01:00",
+      "end": "2026-12-20T04:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Super Club",
+      "free": false,
+      "priceFrom": 20,
+      "url": "https://dice.fm/event/6b1a8bf643a11c0001bc78d1",
       "source": "dice"
     },
     {
