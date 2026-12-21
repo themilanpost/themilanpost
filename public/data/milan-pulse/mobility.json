@@ -1,12 +1,19 @@
 {
-  "updatedAt": "2026-12-16T16:45:31.450Z",
+  "updatedAt": "2026-12-21T14:23:38.808Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "4a16020beb0372a2",
+  "fingerprint": "f1ee26d0018e2e66",
   "lines": [
+    {
+      "id": "M5",
+      "name": "Linea M5 (Lilla)",
+      "status": "warning",
+      "note": "Inter - Lazio: M5 chiude più tardi. Alcune linee deviano.",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
+    },
     {
       "id": "T16",
       "name": "Tram 16",
@@ -50,13 +57,6 @@
       "noteEn": "Urban Redevelopment: diversions and service changes"
     },
     {
-      "id": "T49",
-      "name": "Tram 49",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
       "id": "T51",
       "name": "Tram 51",
       "status": "warning",
@@ -71,13 +71,6 @@
       "noteEn": "Urban Redevelopment: diversions and service changes"
     },
     {
-      "id": "T64",
-      "name": "Tram 64",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
       "id": "T65",
       "name": "Tram 65",
       "status": "warning",
@@ -90,20 +83,6 @@
       "status": "warning",
       "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
       "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T78",
-      "name": "Tram 78",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
-      "id": "T80",
-      "name": "Tram 80",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     },
     {
       "id": "T83",
@@ -125,21 +104,14 @@
       "status": "warning",
       "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
       "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T98",
-      "name": "Tram 98",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     }
   ],
   "alerts": [
     {
       "id": "eefc01fc166d",
       "severity": "warning",
-      "titleIt": "Linee 16, 49, 64, 78, 80 e 98: deviano nei giorni delle partite",
-      "bodyIt": "Alcune linee cambiano servizio prima, durante e dopo la partita. Tram e bus deviati Linea 16 Da due ore prima fino all’inizio della partita, i tram fanno capolinea a San Siro Stadio come al solito, ma saltano al fermata prima (quella di piazza Axum). Durante la partita i tram partono da via Dessié. A fine partita, per un’ora circa, i tram partono dal normale capolinea di San Siro Stadio, ma saltano la fermata dopo (quella di via Dessié). Linea 49 A partire da due ore prima fino al termine della partita , i bus deviano nelle due direzioni e saltano le fermate tra via Harar e via Morgantini. Pas",
+      "titleIt": "Inter - Lazio: M5 chiude più tardi. Alcune linee deviano.",
+      "bodyIt": "Martedì 22 dicembre , alle 21, c'è Inter - Lazio. Alcune linee cambiano servizio prima, durante e dopo la partita. M5 chiude più tardi. Ultima partenza alle 00:30 dai capolinea. Cambiare a Lotto tra M1 e M5 Durante lo spostamento dei tifosi, il corridoio della stazione Lotto che collega M1 e M5 chiude . Per cambiare, uscite dai tornelli di una linea e rientrate da quelli dell’altra: vale lo stesso biglietto . Le stazioni di Segesta e Ippodromo chiudono poco prima della fine della partita Su disposizione della Questura, chiuderemo le stazioni M5 di Ippodromo e Segesta sul finire della partita. ",
       "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/DeviazioniSanSiro.aspx",
       "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/footballmatchservice.aspx",
       "pubDate": "Wed, 21 Feb 2024 18:10:06 GMT",
