@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T14:23:35.605Z",
+  "updatedAt": "2026-12-23T13:11:22.163Z",
   "live": true,
   "range": {
-    "from": "2026-12-21",
-    "to": "2026-12-28"
+    "from": "2026-12-23",
+    "to": "2026-12-30"
   },
   "sources": [
     {
@@ -16,104 +16,11 @@
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-21T14:23:35.605Z"
+      "updatedAt": "2026-12-23T13:11:22.163Z"
     }
   ],
-  "count": 21,
+  "count": 18,
   "events": [
-    {
-      "id": "eb-2005125484300",
-      "title": "Que viva il Teatro! FEsta di Natale",
-      "titleIt": "Que viva il Teatro! FEsta di Natale",
-      "start": "2026-12-21T20:00:00+01:00",
-      "end": "2026-12-22T20:00:00+01:00",
-      "category": "culture",
-      "zone": "Milano",
-      "venue": "FE Fabbrica dell'Esperienza",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/biglietti-que-viva-il-teatro-festa-di-natale-2005125484300",
-      "source": "eventbrite"
-    },
-    {
-      "id": "eb-2004736347381",
-      "title": "Lezione aperta all'Accademia di Brera sulla Fotografia Digitale Sostenibile",
-      "titleIt": "Lezione aperta all'Accademia di Brera sulla Fotografia Digitale Sostenibile",
-      "start": "2026-12-21T20:00:00+01:00",
-      "end": "2026-12-21T20:00:00+01:00",
-      "category": "culture",
-      "zone": "Milano",
-      "venue": "Accademia di Belle Arti di Brera",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/lezione-aperta-allaccademia-di-brera-sulla-fotografia-digitale-sostenibile-tickets-2004736347381",
-      "source": "eventbrite"
-    },
-    {
-      "id": "dice-6b0eb7768361ee000106d07a",
-      "title": "HARDKORO",
-      "titleIt": "HARDKORO",
-      "start": "2026-12-21T20:30:00+01:00",
-      "end": "2026-12-21T22:30:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "BASE Milano",
-      "free": false,
-      "priceFrom": 11.5,
-      "url": "https://dice.fm/event/6b0eb7768361ee000106d07a",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b1bbc7fac715700017dcd4c",
-      "title": "MEET Xmas Party",
-      "titleIt": "MEET Xmas Party",
-      "start": "2026-12-22T18:30:00+01:00",
-      "end": "2026-12-22T20:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "MEET Digital Culture Center",
-      "free": true,
-      "url": "https://dice.fm/event/6b1bbc7fac715700017dcd4c",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b216d2db99c6b00018587c3",
-      "title": "Sessione Sotterranea // Jo",
-      "titleIt": "Sessione Sotterranea // Jo",
-      "start": "2026-12-22T21:00:00+01:00",
-      "end": "2026-12-23T01:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Bachelite cLab",
-      "free": true,
-      "url": "https://dice.fm/event/6b216d2db99c6b00018587c3",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6afd982f843a4300012aa16a",
-      "title": "Hambone | Live al Circolo",
-      "titleIt": "Hambone | Live al Circolo",
-      "start": "2026-12-22T21:30:00+01:00",
-      "end": "2026-12-22T23:30:00+01:00",
-      "category": "music",
-      "zone": "Busto Arsizio",
-      "venue": "Circolo Gagarin",
-      "free": true,
-      "url": "https://dice.fm/event/6afd982f843a4300012aa16a",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6acf6da13afa5e0001c24133",
-      "title": "MILANO SCHOOL FESTIVAL – XMAS EDITION | PUCHO",
-      "titleIt": "MILANO SCHOOL FESTIVAL – XMAS EDITION | PUCHO",
-      "start": "2026-12-22T22:00:00+01:00",
-      "end": "2026-12-23T05:45:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Alcatraz Milano",
-      "free": false,
-      "priceFrom": 15,
-      "url": "https://dice.fm/event/6acf6da13afa5e0001c24133",
-      "source": "dice"
-    },
     {
       "id": "dice-6b25249778c2520001587de7",
       "title": "This is CLab Jazz // Martino Vercesi Trio",
@@ -142,6 +49,19 @@
       "source": "dice"
     },
     {
+      "id": "dice-6b2a6343fe35470001f8a074",
+      "title": "CRISTOTECA - Circolo Agorà",
+      "titleIt": "CRISTOTECA - Circolo Agorà",
+      "start": "2026-12-24T23:00:00+01:00",
+      "end": "2026-12-24T23:45:00+01:00",
+      "category": "music",
+      "zone": "Cusano Milanino",
+      "venue": "Circolo Agorà",
+      "free": true,
+      "url": "https://dice.fm/event/6b2a6343fe35470001f8a074",
+      "source": "dice"
+    },
+    {
       "id": "dice-6b1fcce07b30b2000161763a",
       "title": "Take It Easy Xmas Party with Eternal Love (ACCESSO RISERVATO AI TESSERATI ARCA)",
       "titleIt": "Take It Easy Xmas Party with Eternal Love (ACCESSO RISERVATO AI TESSERATI ARCA)",
@@ -153,6 +73,19 @@
       "free": false,
       "priceFrom": 15,
       "url": "https://dice.fm/event/6b1fcce07b30b2000161763a",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b225c38c3ea7d0001f30caf",
+      "title": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
+      "titleIt": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
+      "start": "2026-12-25T20:00:00+01:00",
+      "end": "2026-12-26T05:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Sam - Sampling Moods",
+      "free": true,
+      "url": "https://dice.fm/event/6b225c38c3ea7d0001f30caf",
       "source": "dice"
     },
     {
@@ -169,16 +102,16 @@
       "source": "dice"
     },
     {
-      "id": "dice-6b225c38c3ea7d0001f30caf",
-      "title": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
-      "titleIt": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
-      "start": "2026-12-25T20:00:00+01:00",
-      "end": "2026-12-26T05:00:00+01:00",
+      "id": "dice-6b2973470fafa90001a2706d",
+      "title": "hi-fi xmas",
+      "titleIt": "hi-fi xmas",
+      "start": "2026-12-25T21:00:00+01:00",
+      "end": "2026-12-26T01:00:00+01:00",
       "category": "music",
       "zone": "Milano",
-      "venue": "Sam - Sampling Moods",
+      "venue": "Lost Bar",
       "free": true,
-      "url": "https://dice.fm/event/6b225c38c3ea7d0001f30caf",
+      "url": "https://dice.fm/event/6b2973470fafa90001a2706d",
       "source": "dice"
     },
     {
@@ -219,6 +152,19 @@
       "free": false,
       "priceFrom": 10,
       "url": "https://dice.fm/event/6b1bf6f6bd03500001734d52",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b2975b452b8330001769a88",
+      "title": "hi-fi électronique for sinners",
+      "titleIt": "hi-fi électronique for sinners",
+      "start": "2026-12-26T21:00:00+01:00",
+      "end": "2026-12-27T01:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Lost Bar",
+      "free": true,
+      "url": "https://dice.fm/event/6b2975b452b8330001769a88",
       "source": "dice"
     },
     {
@@ -303,6 +249,19 @@
       "free": false,
       "priceFrom": 10,
       "url": "https://dice.fm/event/6b119f24ac203b0001f98c0b",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b297730fbbfe400010abebf",
+      "title": "hi-fi dining: global sound",
+      "titleIt": "hi-fi dining: global sound",
+      "start": "2026-12-30T19:00:00+01:00",
+      "end": "2026-12-31T01:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Lost Bar",
+      "free": true,
+      "url": "https://dice.fm/event/6b297730fbbfe400010abebf",
       "source": "dice"
     }
   ]

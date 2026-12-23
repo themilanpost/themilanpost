@@ -1,117 +1,68 @@
 {
-  "updatedAt": "2026-12-21T14:23:38.808Z",
+  "updatedAt": "2026-12-23T13:11:23.680Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "f1ee26d0018e2e66",
+  "fingerprint": "c0a21b6d30483820",
   "lines": [
     {
-      "id": "M5",
-      "name": "Linea M5 (Lilla)",
+      "id": "M3",
+      "name": "Linea M3 (Gialla)",
       "status": "warning",
-      "note": "Inter - Lazio: M5 chiude più tardi. Alcune linee deviano.",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
+      "note": "Nuove scale mobili su M3: impianti fuori servizio durante i cantieri",
+      "noteEn": "Accessibility improvements on the M3 line: escalators temporarily out of service"
     },
     {
       "id": "T16",
       "name": "Tram 16",
       "status": "warning",
-      "note": "Tram 16: devia e cambia capolinea",
-      "noteEn": "Tram 16: service changes"
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     },
     {
-      "id": "T166",
-      "name": "Tram 166",
+      "id": "T49",
+      "name": "Tram 49",
       "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     },
     {
-      "id": "T172",
-      "name": "Tram 172",
+      "id": "T64",
+      "name": "Tram 64",
       "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     },
     {
-      "id": "T31",
-      "name": "Tram 31",
+      "id": "T78",
+      "name": "Tram 78",
       "status": "warning",
-      "note": "Tram 31: sono sospese le corse notturne per Lagosta",
-      "noteEn": "Tram 31: night service to Lagosta is suspended"
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     },
     {
-      "id": "T4",
-      "name": "Tram 4",
+      "id": "T80",
+      "name": "Tram 80",
       "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     },
     {
-      "id": "T42",
-      "name": "Tram 42",
+      "id": "T98",
+      "name": "Tram 98",
       "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T51",
-      "name": "Tram 51",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T52",
-      "name": "Tram 52",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T65",
-      "name": "Tram 65",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T7",
-      "name": "Tram 7",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T83",
-      "name": "Tram 83",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T86",
-      "name": "Tram 86",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
-    },
-    {
-      "id": "T92",
-      "name": "Tram 92",
-      "status": "warning",
-      "note": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "noteEn": "Urban Redevelopment: diversions and service changes"
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
+      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
     }
   ],
   "alerts": [
     {
       "id": "eefc01fc166d",
       "severity": "warning",
-      "titleIt": "Inter - Lazio: M5 chiude più tardi. Alcune linee deviano.",
-      "bodyIt": "Martedì 22 dicembre , alle 21, c'è Inter - Lazio. Alcune linee cambiano servizio prima, durante e dopo la partita. M5 chiude più tardi. Ultima partenza alle 00:30 dai capolinea. Cambiare a Lotto tra M1 e M5 Durante lo spostamento dei tifosi, il corridoio della stazione Lotto che collega M1 e M5 chiude . Per cambiare, uscite dai tornelli di una linea e rientrate da quelli dell’altra: vale lo stesso biglietto . Le stazioni di Segesta e Ippodromo chiudono poco prima della fine della partita Su disposizione della Questura, chiuderemo le stazioni M5 di Ippodromo e Segesta sul finire della partita. ",
+      "titleIt": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
+      "bodyIt": "Alcune linee cambiano servizio prima, durante e dopo la partita. Tram e bus deviati Linea 16 Da due ore prima fino all’inizio della partita, i tram fanno capolinea a San Siro Stadio come al solito, ma saltano al fermata prima (quella di piazza Axum). Durante la partita i tram partono da via Dessié. A fine partita, per un’ora circa, i tram partono dal normale capolinea di San Siro Stadio, ma saltano la fermata dopo (quella di via Dessié). Linea 49 A partire da due ore prima fino al termine della partita , i bus deviano nelle due direzioni e saltano le fermate tra via Harar e via Morgantini. Pas",
       "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/DeviazioniSanSiro.aspx",
       "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/footballmatchservice.aspx",
       "pubDate": "Wed, 21 Feb 2024 18:10:06 GMT",
@@ -119,37 +70,15 @@
       "bodyEn": "On Thursday, December 10, M5 and M1 (from Lotto to Sesto) close later. Some trams and buses change service before, during, and after the match. At the disposal of the public security authorities, we will close the M5 stations of Ippodromo and Segesta at the end of the match. On the way out of the stadium, use the M5 stations of San Siro Stadio and Lotto, or walk to the M1 Lotto station in 15 minutes. For reasons of public order, the direct corridor to change between the M1 and M5 lines may be closed. For a change, exit the Turnstiles of one line and re-enter those of the other: the same ticket"
     },
     {
-      "id": "0c8f2c633884",
+      "id": "7a61a27908ef",
       "severity": "warning",
-      "titleIt": "Linee 4, 7, 16, 31, 42, 51, 52, 65, 83, 86, 92, 166, 172 e NM3: cambiamenti del servizio",
-      "bodyIt": "È in corso la riqualificazione di diverse zone della città. I lavori riguardano il rinnovo di strade, acquedotto, fognature, rete elettrica e binari dei tram. Continuano anche i lavori del Comune di Milano e MM per la costruzione della nuova metrotranvia a nord della città e della nuova corsia preferenziale dei filobus in viale Umbria e via Comelico. Linee 4, B4, 42, 51, 52, 83, 166 e 172 Tram 7 Tram 16 Tram 31 Bus 65 e NM3 Bus 86 Filobus 92",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Riqualificazioneurbanadeviazioniecambiamentidelservizio.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/UrbanRedevelopmentdiversionsandservicechanges.aspx",
-      "pubDate": "Fri, 20 Feb 2026 12:00:43 GMT",
-      "titleEn": "Urban Redevelopment: diversions and service changes",
-      "bodyEn": "The redevelopment works on via Correnti and via Ornato are underway. The project involves the renewal of roads, the water supply system, the sewers and the tram tracks. There are also construction works for the new metrotram North of the city and the new trolleybus lane on viale Umbria and via Comelico."
-    },
-    {
-      "id": "69104ec87876",
-      "severity": "warning",
-      "titleIt": "Tram 31: sono sospese le corse notturne per Lagosta",
-      "bodyIt": "Continuano i lavori del Comune di Milano e di MM per la costruzione della metrotranvia nord. Aggiorneremo questa pagina con i cambiamenti legati alle prossime fasi dei lavori. Fino al termine dei lavori in viale Fulvio Testi Dopo la mezzanotte, i tram sono sospesi tra piazzale Lagosta e Bicocca . Tra Ca’ Granda e Marche considerate il tram 5.",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram31dal1°lugliosonosospeselecorsenotturneperLagosta.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Tram31startingfromJuly1st,nightservicetoLagostaissuspended.aspx",
-      "pubDate": "Thu, 25 Jun 2026 08:17:54 GMT",
-      "titleEn": "Tram 31: night service to Lagosta is suspended",
-      "bodyEn": "The Municipality of Milan and MM are continuing construction work for the North Metrotranvia. We will update this page with changes related to the next phases of the work. After midnight, tram 31 is suspended between piazzale Lagosta and Bicocca . Between Ca’ Granda and Marche, you can use tram 5 instead."
-    },
-    {
-      "id": "57e7f2403540",
-      "severity": "warning",
-      "titleIt": "Tram 16: devia e cambia capolinea",
-      "bodyIt": "version Continuano i lavori del Comune di Milano e di MM per la costruzione della nuova corsia preferenziale dei filobus nella zona di viale Umbria e via Comelico. Il 16 fa servizio tra San Siro e via Lamarmora Da via Lamarmora, i tram poi deviano in viale Monte Nero. Passano da piazza Cinque Giornate, corso XXII Marzo, piazza Emilia, viale Umbria, piazzale Martini. Fanno le stesse fermate del tram 12 fino al capolinea Molise. Da lì ripartono verso San Siro sullo stesso percorso. Tra via Cadore e via Monte Velino i tram sono sostituiti dai bus B16 - Mappa Verso Monte Velino: i bus partono da v",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram16deviaecambiacapolineadal31agosto.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Tram16changeofservicefromAugust31.aspx",
-      "pubDate": "Fri, 28 Aug 2026 06:44:50 GMT",
-      "titleEn": "Tram 16: service changes",
-      "bodyEn": "There are road works for the construction of the new lane for trolleybuses in viale Umbria. Tram 16 will change service until the end of the year. From via Lamarmora, trams divert on viale Monte Nero. Then they run on piazza Cinque Giornate, corso XXIII Marzo, piazza Emilia, viale Umbria, piazzale Martini. They stop at the same stops as tram 12 until Molise terminus. From Molise they return to the stadium on the same route. Alight at the tram 16 stop of corso XXII Marzo/Cadore and take the bus B16 towards Monte Velino on via Cadore, at the same stop as bus 66. Take the bus B16 on via Varsavia "
+      "titleIt": "Nuove scale mobili su M3: impianti fuori servizio durante i cantieri",
+      "bodyIt": "Stiamo sostituendo le scale mobili della M3 arrivate a fine vita, per garantire l’accessibilità della linea nei prossimi anni. Ci scusiamo per i disagi: durante i cantieri le scale di alcune stazioni sono fuori servizio (le stazioni sono aperte e i treni fermano come al solito). Stazioni con alcune scale mobili fuori servizio Maciachini : sono fuori servizio 2 scale mobili fino a metà gennaio e 1 scala mobile fino a fine maggio. Ascensori e montascale in tempo reale Controllate il funzionamento degli ascensori e dei montascale di tutte le stazioni da questa pagina o sulla nostra app. Per infor",
+      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/NuoviascensoriescalemobilisuM3.aspx",
+      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/AccessibilityimprovementsonM3linereplacementworks.aspx",
+      "pubDate": "Thu, 28 Nov 2024 14:49:30 GMT",
+      "titleEn": "Accessibility improvements on the M3 line: escalators temporarily out of service",
+      "bodyEn": "We are installing new escalators to ensure the M3 line remains accessible to all passengers. We apologize for any inconvenience this may cause to your journey. Please note: during replacement works, escalators in some stations are out of service (the stations remain open and trains stop as usual). For real-time information about disruptions affecting lifts and stairlifts, please check our app or visit this page . You can also call 02 48 607 607 and press 1 for information about accessible options and to plan a step-free journey."
     }
   ]
 }

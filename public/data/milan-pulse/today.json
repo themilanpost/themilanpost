@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T14:23:35.605Z",
+  "updatedAt": "2026-12-23T13:11:22.163Z",
   "live": true,
   "range": {
-    "from": "2026-12-21",
-    "to": "2026-12-21"
+    "from": "2026-12-23",
+    "to": "2026-12-23"
   },
   "sources": [
     {
@@ -16,49 +16,22 @@
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-21T14:23:35.605Z"
+      "updatedAt": "2026-12-23T13:11:22.163Z"
     }
   ],
-  "count": 3,
+  "count": 1,
   "events": [
     {
-      "id": "eb-2005125484300",
-      "title": "Que viva il Teatro! FEsta di Natale",
-      "titleIt": "Que viva il Teatro! FEsta di Natale",
-      "start": "2026-12-21T20:00:00+01:00",
-      "end": "2026-12-22T20:00:00+01:00",
-      "category": "culture",
-      "zone": "Milano",
-      "venue": "FE Fabbrica dell'Esperienza",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/biglietti-que-viva-il-teatro-festa-di-natale-2005125484300",
-      "source": "eventbrite"
-    },
-    {
-      "id": "eb-2004736347381",
-      "title": "Lezione aperta all'Accademia di Brera sulla Fotografia Digitale Sostenibile",
-      "titleIt": "Lezione aperta all'Accademia di Brera sulla Fotografia Digitale Sostenibile",
-      "start": "2026-12-21T20:00:00+01:00",
-      "end": "2026-12-21T20:00:00+01:00",
-      "category": "culture",
-      "zone": "Milano",
-      "venue": "Accademia di Belle Arti di Brera",
-      "free": false,
-      "url": "https://www.eventbrite.it/e/lezione-aperta-allaccademia-di-brera-sulla-fotografia-digitale-sostenibile-tickets-2004736347381",
-      "source": "eventbrite"
-    },
-    {
-      "id": "dice-6b0eb7768361ee000106d07a",
-      "title": "HARDKORO",
-      "titleIt": "HARDKORO",
-      "start": "2026-12-21T20:30:00+01:00",
-      "end": "2026-12-21T22:30:00+01:00",
+      "id": "dice-6b25249778c2520001587de7",
+      "title": "This is CLab Jazz // Martino Vercesi Trio",
+      "titleIt": "This is CLab Jazz // Martino Vercesi Trio",
+      "start": "2026-12-23T21:00:00+01:00",
+      "end": "2026-12-24T01:00:00+01:00",
       "category": "music",
       "zone": "Milano",
-      "venue": "BASE Milano",
-      "free": false,
-      "priceFrom": 11.5,
-      "url": "https://dice.fm/event/6b0eb7768361ee000106d07a",
+      "venue": "Bachelite cLab",
+      "free": true,
+      "url": "https://dice.fm/event/6b25249778c2520001587de7",
       "source": "dice"
     }
   ]
