@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T13:11:22.163Z",
+  "updatedAt": "2026-12-25T13:09:00.072Z",
   "live": true,
   "range": {
-    "from": "2026-12-23",
-    "to": "2026-12-23"
+    "from": "2026-12-25",
+    "to": "2026-12-25"
   },
   "sources": [
     {
@@ -16,22 +16,116 @@
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-23T13:11:22.163Z"
+      "updatedAt": "2026-12-25T13:09:00.072Z"
     }
   ],
-  "count": 1,
+  "count": 8,
   "events": [
     {
-      "id": "dice-6b25249778c2520001587de7",
-      "title": "This is CLab Jazz // Martino Vercesi Trio",
-      "titleIt": "This is CLab Jazz // Martino Vercesi Trio",
-      "start": "2026-12-23T21:00:00+01:00",
-      "end": "2026-12-24T01:00:00+01:00",
+      "id": "dice-6b1fcce07b30b2000161763a",
+      "title": "Take It Easy Xmas Party with Eternal Love (ACCESSO RISERVATO AI TESSERATI ARCA)",
+      "titleIt": "Take It Easy Xmas Party with Eternal Love (ACCESSO RISERVATO AI TESSERATI ARCA)",
+      "start": "2026-12-25T18:00:00+01:00",
+      "end": "2026-12-26T03:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "ARCA",
+      "free": false,
+      "priceFrom": 18,
+      "url": "https://dice.fm/event/6b1fcce07b30b2000161763a",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b204303d18f6b0001064b3b",
+      "title": "Kebab completo- Festa di Natale",
+      "titleIt": "Kebab completo- Festa di Natale",
+      "start": "2026-12-25T20:00:00+01:00",
+      "end": "2026-12-26T04:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Altrove",
+      "free": true,
+      "url": "https://dice.fm/event/6b204303d18f6b0001064b3b",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b225c38c3ea7d0001f30caf",
+      "title": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
+      "titleIt": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
+      "start": "2026-12-25T20:00:00+01:00",
+      "end": "2026-12-26T05:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Sam - Sampling Moods",
+      "free": true,
+      "url": "https://dice.fm/event/6b225c38c3ea7d0001f30caf",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b2973470fafa90001a2706d",
+      "title": "hi-fi xmas",
+      "titleIt": "hi-fi xmas",
+      "start": "2026-12-25T21:00:00+01:00",
+      "end": "2026-12-26T01:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Lost Bar",
+      "free": true,
+      "url": "https://dice.fm/event/6b2973470fafa90001a2706d",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b255d1d2f25270001d74dcf",
+      "title": "The Blues Ensemble // La Jam Blues di Natale",
+      "titleIt": "The Blues Ensemble // La Jam Blues di Natale",
+      "start": "2026-12-25T21:00:00+01:00",
+      "end": "2026-12-26T01:00:00+01:00",
       "category": "music",
       "zone": "Milano",
       "venue": "Bachelite cLab",
       "free": true,
-      "url": "https://dice.fm/event/6b25249778c2520001587de7",
+      "url": "https://dice.fm/event/6b255d1d2f25270001d74dcf",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b081331b1e58d00019c7703",
+      "title": "Natale a Magnolia con Vito War & Tamburo Gio",
+      "titleIt": "Natale a Magnolia con Vito War & Tamburo Gio",
+      "start": "2026-12-25T23:00:00+01:00",
+      "end": "2026-12-26T04:00:00+01:00",
+      "category": "music",
+      "zone": "Segrate",
+      "venue": "Circolo Magnolia (Indoor)",
+      "free": true,
+      "url": "https://dice.fm/event/6b081331b1e58d00019c7703",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6af2ee65cd370400019c27b6",
+      "title": "SINGLE BELLS – CHRISTMAS SINGLES PARTY",
+      "titleIt": "SINGLE BELLS – CHRISTMAS SINGLES PARTY",
+      "start": "2026-12-25T23:00:00+01:00",
+      "end": "2026-12-26T05:45:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Alcatraz Milano",
+      "free": false,
+      "priceFrom": 12,
+      "url": "https://dice.fm/event/6af2ee65cd370400019c27b6",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b1bf6f6bd03500001734d52",
+      "title": "APOLLO XMAS PARTY W/ APE & SALARADIO ",
+      "titleIt": "APOLLO XMAS PARTY W/ APE & SALARADIO ",
+      "start": "2026-12-25T23:30:00+01:00",
+      "end": "2026-12-26T05:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "APOLLO CLUB MILANO ",
+      "free": false,
+      "priceFrom": 10,
+      "url": "https://dice.fm/event/6b1bf6f6bd03500001734d52",
       "source": "dice"
     }
   ]
