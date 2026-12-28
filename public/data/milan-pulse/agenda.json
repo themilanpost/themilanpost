@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T13:09:00.072Z",
+  "updatedAt": "2026-12-28T15:42:15.596Z",
   "live": true,
   "range": {
-    "from": "2026-12-25",
-    "to": "2027-01-01"
+    "from": "2026-12-28",
+    "to": "2027-01-04"
   },
   "sources": [
     {
@@ -16,229 +16,11 @@
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-25T13:09:00.072Z"
+      "updatedAt": "2026-12-28T15:42:15.596Z"
     }
   ],
-  "count": 41,
+  "count": 27,
   "events": [
-    {
-      "id": "dice-6b1fcce07b30b2000161763a",
-      "title": "Take It Easy Xmas Party with Eternal Love (ACCESSO RISERVATO AI TESSERATI ARCA)",
-      "titleIt": "Take It Easy Xmas Party with Eternal Love (ACCESSO RISERVATO AI TESSERATI ARCA)",
-      "start": "2026-12-25T18:00:00+01:00",
-      "end": "2026-12-26T03:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "ARCA",
-      "free": false,
-      "priceFrom": 18,
-      "url": "https://dice.fm/event/6b1fcce07b30b2000161763a",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b204303d18f6b0001064b3b",
-      "title": "Kebab completo- Festa di Natale",
-      "titleIt": "Kebab completo- Festa di Natale",
-      "start": "2026-12-25T20:00:00+01:00",
-      "end": "2026-12-26T04:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Altrove",
-      "free": true,
-      "url": "https://dice.fm/event/6b204303d18f6b0001064b3b",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b225c38c3ea7d0001f30caf",
-      "title": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
-      "titleIt": "XMAS IS XSAM - RITUALIA CHRISTMAS IN SAM",
-      "start": "2026-12-25T20:00:00+01:00",
-      "end": "2026-12-26T05:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Sam - Sampling Moods",
-      "free": true,
-      "url": "https://dice.fm/event/6b225c38c3ea7d0001f30caf",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b2973470fafa90001a2706d",
-      "title": "hi-fi xmas",
-      "titleIt": "hi-fi xmas",
-      "start": "2026-12-25T21:00:00+01:00",
-      "end": "2026-12-26T01:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Lost Bar",
-      "free": true,
-      "url": "https://dice.fm/event/6b2973470fafa90001a2706d",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b255d1d2f25270001d74dcf",
-      "title": "The Blues Ensemble // La Jam Blues di Natale",
-      "titleIt": "The Blues Ensemble // La Jam Blues di Natale",
-      "start": "2026-12-25T21:00:00+01:00",
-      "end": "2026-12-26T01:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Bachelite cLab",
-      "free": true,
-      "url": "https://dice.fm/event/6b255d1d2f25270001d74dcf",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b081331b1e58d00019c7703",
-      "title": "Natale a Magnolia con Vito War & Tamburo Gio",
-      "titleIt": "Natale a Magnolia con Vito War & Tamburo Gio",
-      "start": "2026-12-25T23:00:00+01:00",
-      "end": "2026-12-26T04:00:00+01:00",
-      "category": "music",
-      "zone": "Segrate",
-      "venue": "Circolo Magnolia (Indoor)",
-      "free": true,
-      "url": "https://dice.fm/event/6b081331b1e58d00019c7703",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6af2ee65cd370400019c27b6",
-      "title": "SINGLE BELLS – CHRISTMAS SINGLES PARTY",
-      "titleIt": "SINGLE BELLS – CHRISTMAS SINGLES PARTY",
-      "start": "2026-12-25T23:00:00+01:00",
-      "end": "2026-12-26T05:45:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Alcatraz Milano",
-      "free": false,
-      "priceFrom": 12,
-      "url": "https://dice.fm/event/6af2ee65cd370400019c27b6",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b1bf6f6bd03500001734d52",
-      "title": "APOLLO XMAS PARTY W/ APE & SALARADIO ",
-      "titleIt": "APOLLO XMAS PARTY W/ APE & SALARADIO ",
-      "start": "2026-12-25T23:30:00+01:00",
-      "end": "2026-12-26T05:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "APOLLO CLUB MILANO ",
-      "free": false,
-      "priceFrom": 10,
-      "url": "https://dice.fm/event/6b1bf6f6bd03500001734d52",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b2975b452b8330001769a88",
-      "title": "hi-fi électronique for sinners",
-      "titleIt": "hi-fi électronique for sinners",
-      "start": "2026-12-26T21:00:00+01:00",
-      "end": "2026-12-27T01:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Lost Bar",
-      "free": true,
-      "url": "https://dice.fm/event/6b2975b452b8330001769a88",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b009993e94b7700017ee02a",
-      "title": "FORSE PERCHÉ SON VIVO",
-      "titleIt": "FORSE PERCHÉ SON VIVO",
-      "start": "2026-12-26T21:00:00+01:00",
-      "end": "2026-12-27T01:00:00+01:00",
-      "category": "music",
-      "zone": "Mezzago",
-      "venue": "Bloom",
-      "free": false,
-      "priceFrom": 17.08,
-      "url": "https://dice.fm/event/6b009993e94b7700017ee02a",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b1958c14db20000013ebb0e",
-      "title": "Video Killed The Radio Star",
-      "titleIt": "Video Killed The Radio Star",
-      "start": "2026-12-26T22:00:00+01:00",
-      "end": "2026-12-27T02:00:00+01:00",
-      "category": "music",
-      "zone": "Bergamo",
-      "venue": "Daste",
-      "free": false,
-      "priceFrom": 11,
-      "url": "https://dice.fm/event/6b1958c14db20000013ebb0e",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6af2f27a0ffaf60001dda1e2",
-      "title": "SECRET SANTA – REGGAETON PARTY",
-      "titleIt": "SECRET SANTA – REGGAETON PARTY",
-      "start": "2026-12-26T23:00:00+01:00",
-      "end": "2026-12-27T05:45:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Alcatraz Milano",
-      "free": false,
-      "priceFrom": 10,
-      "url": "https://dice.fm/event/6af2f27a0ffaf60001dda1e2",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b28ed1d2e8e9f0001ba6e03",
-      "title": "UNDERPASS - BURNSKI",
-      "titleIt": "UNDERPASS - BURNSKI",
-      "start": "2026-12-26T23:00:00+01:00",
-      "end": "2026-12-27T05:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Tunnel Club",
-      "free": false,
-      "priceFrom": 17.05,
-      "url": "https://dice.fm/event/6b28ed1d2e8e9f0001ba6e03",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b2006023e8f3600010fd911",
-      "title": "ALTERNATIVE XMAS PARTY / Black Hole Milano",
-      "titleIt": "ALTERNATIVE XMAS PARTY / Black Hole Milano",
-      "start": "2026-12-26T23:00:00+01:00",
-      "end": "2026-12-27T04:30:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Black Hole",
-      "free": false,
-      "priceFrom": 10,
-      "url": "https://dice.fm/event/6b2006023e8f3600010fd911",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b210f2868cf1600015bfda2",
-      "title": "Nosleep \" Christmas edition \"",
-      "titleIt": "Nosleep \" Christmas edition \"",
-      "start": "2026-12-26T23:45:00+01:00",
-      "end": "2026-12-27T05:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Spazio Diaz",
-      "free": false,
-      "priceFrom": 11.3,
-      "url": "https://dice.fm/event/6b210f2868cf1600015bfda2",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b119f24ac203b0001f98c0b",
-      "title": "La Metallata di Natale w/ Blak Saagan, Hyperwülff, Rise Above Dead & Mangiafuoco",
-      "titleIt": "La Metallata di Natale w/ Blak Saagan, Hyperwülff, Rise Above Dead & Mangiafuoco",
-      "start": "2026-12-27T20:00:00+01:00",
-      "end": "2026-12-27T23:30:00+01:00",
-      "category": "music",
-      "zone": "Segrate",
-      "venue": "Circolo Magnolia (Indoor)",
-      "free": false,
-      "priceFrom": 10,
-      "url": "https://dice.fm/event/6b119f24ac203b0001f98c0b",
-      "source": "dice"
-    },
     {
       "id": "dice-6b297730fbbfe400010abebf",
       "title": "hi-fi dining: global sound",
@@ -254,15 +36,14 @@
     },
     {
       "id": "dice-6b2996edb472d1000164ef14",
-      "title": "hi-fi dining: nye 2027",
-      "titleIt": "hi-fi dining: nye 2027",
+      "title": "hi-fi new year's eve",
+      "titleIt": "hi-fi new year's eve",
       "start": "2026-12-31T19:00:00+01:00",
       "end": "2027-01-01T03:00:00+01:00",
       "category": "music",
       "zone": "Milano",
       "venue": "Lost Bar",
-      "free": false,
-      "priceFrom": 0,
+      "free": true,
       "url": "https://dice.fm/event/6b2996edb472d1000164ef14",
       "source": "dice"
     },
@@ -374,10 +155,10 @@
     },
     {
       "id": "dice-6b195cf4ca29bd0001f2cccb",
-      "title": "MALEDETTO CAPODANNO",
-      "titleIt": "MALEDETTO CAPODANNO",
-      "start": "2026-12-31T20:30:00+01:00",
-      "end": "2027-01-01T00:30:00+01:00",
+      "title": "MALEDETTO CAPODANNO - PURO PERREO",
+      "titleIt": "MALEDETTO CAPODANNO - PURO PERREO",
+      "start": "2026-12-31T22:00:00+01:00",
+      "end": "2027-01-01T02:00:00+01:00",
       "category": "music",
       "zone": "Milano",
       "venue": "Ostello Bello Milano Duomo",
@@ -395,8 +176,22 @@
       "zone": "Segrate",
       "venue": "AiMi Club Milano",
       "free": false,
-      "priceFrom": 32.7,
+      "priceFrom": 11,
       "url": "https://dice.fm/event/6b22bebade6daf00011a2451",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b191359b23dd00001738528",
+      "title": "Gran Galà di Capodanno: Time Travel Night [1986-2026]",
+      "titleIt": "Gran Galà di Capodanno: Time Travel Night [1986-2026]",
+      "start": "2026-12-31T22:30:00+01:00",
+      "end": "2027-01-01T03:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "ARCI Bellezza",
+      "free": false,
+      "priceFrom": 17.25,
+      "url": "https://dice.fm/event/6b191359b23dd00001738528",
       "source": "dice"
     },
     {
@@ -411,20 +206,6 @@
       "free": false,
       "priceFrom": 30,
       "url": "https://dice.fm/event/6b28123cb6bec100011d2f73",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b191359b23dd00001738528",
-      "title": "Gran Galà di Capodanno: Time Travel Night [1986-2026]",
-      "titleIt": "Gran Galà di Capodanno: Time Travel Night [1986-2026]",
-      "start": "2026-12-31T22:30:00+01:00",
-      "end": "2027-01-01T03:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "ARCI Bellezza",
-      "free": false,
-      "priceFrom": 13.8,
-      "url": "https://dice.fm/event/6b191359b23dd00001738528",
       "source": "dice"
     },
     {
@@ -456,6 +237,20 @@
       "source": "dice"
     },
     {
+      "id": "dice-6b132a983e290900018b8fcc",
+      "title": "Giardino Dei Visionari - Capodanno",
+      "titleIt": "Giardino Dei Visionari - Capodanno",
+      "start": "2026-12-31T23:00:00+01:00",
+      "end": "2027-01-01T05:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Super Club",
+      "free": false,
+      "priceFrom": 25,
+      "url": "https://dice.fm/event/6b132a983e290900018b8fcc",
+      "source": "dice"
+    },
+    {
       "id": "dice-6b16fe5ebd3fba0001cc3591",
       "title": "Le Cannibale New Year’s Eve",
       "titleIt": "Le Cannibale New Year’s Eve",
@@ -467,6 +262,20 @@
       "free": false,
       "priceFrom": 21.8,
       "url": "https://dice.fm/event/6b16fe5ebd3fba0001cc3591",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b1322d84af55c000150a8f6",
+      "title": "VICE CLUB New Year's Eve Party | Capodanno Milano",
+      "titleIt": "VICE CLUB New Year's Eve Party | Capodanno Milano",
+      "start": "2026-12-31T23:00:00+01:00",
+      "end": "2027-01-01T04:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "SALONE 14 @ Yellowsquare",
+      "free": false,
+      "priceFrom": 15,
+      "url": "https://dice.fm/event/6b1322d84af55c000150a8f6",
       "source": "dice"
     },
     {
@@ -498,20 +307,6 @@
       "source": "dice"
     },
     {
-      "id": "dice-6b132a983e290900018b8fcc",
-      "title": "Giardino Dei Visionari - Capodanno",
-      "titleIt": "Giardino Dei Visionari - Capodanno",
-      "start": "2026-12-31T23:00:00+01:00",
-      "end": "2027-01-01T05:00:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "Super Club",
-      "free": false,
-      "priceFrom": 25,
-      "url": "https://dice.fm/event/6b132a983e290900018b8fcc",
-      "source": "dice"
-    },
-    {
       "id": "dice-6b2a674bd942710001097376",
       "title": "CAPODANNO IN AGORÀ ",
       "titleIt": "CAPODANNO IN AGORÀ ",
@@ -534,7 +329,7 @@
       "zone": "Milano",
       "venue": "APOLLO CLUB MILANO ",
       "free": false,
-      "priceFrom": 23,
+      "priceFrom": 29,
       "url": "https://dice.fm/event/6b1bf8f82e67ce000114e446",
       "source": "dice"
     },
@@ -578,6 +373,20 @@
       "free": false,
       "priceFrom": 15,
       "url": "https://dice.fm/event/6b241c5c83d6a00001a9fffe",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b082a9e3dc572000141ee3e",
+      "title": "VALERIO LUNDINI & I VAZZANIKKI Tombolata Musicale di Buon 2027",
+      "titleIt": "VALERIO LUNDINI & I VAZZANIKKI Tombolata Musicale di Buon 2027",
+      "start": "2027-01-02T21:00:00+01:00",
+      "end": "2027-01-02T23:30:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Santeria Toscana 31",
+      "free": false,
+      "priceFrom": 25,
+      "url": "https://dice.fm/event/6b082a9e3dc572000141ee3e",
       "source": "dice"
     }
   ]
