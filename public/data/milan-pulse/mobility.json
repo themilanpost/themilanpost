@@ -1,84 +1,11 @@
 {
-  "updatedAt": "2026-12-23T13:11:23.680Z",
+  "updatedAt": "2026-12-30T13:44:11.669Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "c0a21b6d30483820",
-  "lines": [
-    {
-      "id": "M3",
-      "name": "Linea M3 (Gialla)",
-      "status": "warning",
-      "note": "Nuove scale mobili su M3: impianti fuori servizio durante i cantieri",
-      "noteEn": "Accessibility improvements on the M3 line: escalators temporarily out of service"
-    },
-    {
-      "id": "T16",
-      "name": "Tram 16",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
-      "id": "T49",
-      "name": "Tram 49",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
-      "id": "T64",
-      "name": "Tram 64",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
-      "id": "T78",
-      "name": "Tram 78",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
-      "id": "T80",
-      "name": "Tram 80",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    },
-    {
-      "id": "T98",
-      "name": "Tram 98",
-      "status": "warning",
-      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
-      "noteEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service"
-    }
-  ],
-  "alerts": [
-    {
-      "id": "eefc01fc166d",
-      "severity": "warning",
-      "titleIt": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite.",
-      "bodyIt": "Alcune linee cambiano servizio prima, durante e dopo la partita. Tram e bus deviati Linea 16 Da due ore prima fino all’inizio della partita, i tram fanno capolinea a San Siro Stadio come al solito, ma saltano al fermata prima (quella di piazza Axum). Durante la partita i tram partono da via Dessié. A fine partita, per un’ora circa, i tram partono dal normale capolinea di San Siro Stadio, ma saltano la fermata dopo (quella di via Dessié). Linea 49 A partire da due ore prima fino al termine della partita , i bus deviano nelle due direzioni e saltano le fermate tra via Harar e via Morgantini. Pas",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/DeviazioniSanSiro.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/footballmatchservice.aspx",
-      "pubDate": "Wed, 21 Feb 2024 18:10:06 GMT",
-      "titleEn": "Milan vs Sunderland: M1 and M5 close later, some trams and buses change service",
-      "bodyEn": "On Thursday, December 10, M5 and M1 (from Lotto to Sesto) close later. Some trams and buses change service before, during, and after the match. At the disposal of the public security authorities, we will close the M5 stations of Ippodromo and Segesta at the end of the match. On the way out of the stadium, use the M5 stations of San Siro Stadio and Lotto, or walk to the M1 Lotto station in 15 minutes. For reasons of public order, the direct corridor to change between the M1 and M5 lines may be closed. For a change, exit the Turnstiles of one line and re-enter those of the other: the same ticket"
-    },
-    {
-      "id": "7a61a27908ef",
-      "severity": "warning",
-      "titleIt": "Nuove scale mobili su M3: impianti fuori servizio durante i cantieri",
-      "bodyIt": "Stiamo sostituendo le scale mobili della M3 arrivate a fine vita, per garantire l’accessibilità della linea nei prossimi anni. Ci scusiamo per i disagi: durante i cantieri le scale di alcune stazioni sono fuori servizio (le stazioni sono aperte e i treni fermano come al solito). Stazioni con alcune scale mobili fuori servizio Maciachini : sono fuori servizio 2 scale mobili fino a metà gennaio e 1 scala mobile fino a fine maggio. Ascensori e montascale in tempo reale Controllate il funzionamento degli ascensori e dei montascale di tutte le stazioni da questa pagina o sulla nostra app. Per infor",
-      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/NuoviascensoriescalemobilisuM3.aspx",
-      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/AccessibilityimprovementsonM3linereplacementworks.aspx",
-      "pubDate": "Thu, 28 Nov 2024 14:49:30 GMT",
-      "titleEn": "Accessibility improvements on the M3 line: escalators temporarily out of service",
-      "bodyEn": "We are installing new escalators to ensure the M3 line remains accessible to all passengers. We apologize for any inconvenience this may cause to your journey. Please note: during replacement works, escalators in some stations are out of service (the stations remain open and trains stop as usual). For real-time information about disruptions affecting lifts and stairlifts, please check our app or visit this page . You can also call 02 48 607 607 and press 1 for information about accessible options and to plan a step-free journey."
-    }
-  ]
+  "fingerprint": "e3b0c44298fc1c14",
+  "lines": [],
+  "alerts": []
 }

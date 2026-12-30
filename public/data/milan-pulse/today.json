@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T15:42:15.596Z",
+  "updatedAt": "2026-12-30T13:44:10.857Z",
   "live": true,
   "range": {
-    "from": "2026-12-28",
-    "to": "2026-12-28"
+    "from": "2026-12-30",
+    "to": "2026-12-30"
   },
   "sources": [
     {
@@ -16,9 +16,23 @@
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-28T15:42:15.596Z"
+      "updatedAt": "2026-12-30T13:44:10.857Z"
     }
   ],
-  "count": 0,
-  "events": []
+  "count": 1,
+  "events": [
+    {
+      "id": "dice-6b297730fbbfe400010abebf",
+      "title": "hi-fi dining: global sound",
+      "titleIt": "hi-fi dining: global sound",
+      "start": "2026-12-30T19:00:00+01:00",
+      "end": "2026-12-31T01:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Lost Bar",
+      "free": true,
+      "url": "https://dice.fm/event/6b297730fbbfe400010abebf",
+      "source": "dice"
+    }
+  ]
 }

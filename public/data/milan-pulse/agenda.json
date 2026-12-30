@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T15:42:15.596Z",
+  "updatedAt": "2026-12-30T13:44:10.857Z",
   "live": true,
   "range": {
-    "from": "2026-12-28",
-    "to": "2027-01-04"
+    "from": "2026-12-30",
+    "to": "2027-01-06"
   },
   "sources": [
     {
@@ -16,10 +16,10 @@
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-28T15:42:15.596Z"
+      "updatedAt": "2026-12-30T13:44:10.857Z"
     }
   ],
-  "count": 27,
+  "count": 29,
   "events": [
     {
       "id": "dice-6b297730fbbfe400010abebf",
@@ -32,6 +32,19 @@
       "venue": "Lost Bar",
       "free": true,
       "url": "https://dice.fm/event/6b297730fbbfe400010abebf",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b2ab138fe354700011e84db",
+      "title": "CAPODANNO",
+      "titleIt": "CAPODANNO",
+      "start": "2026-12-31T19:00:00+01:00",
+      "end": "2027-01-01T05:00:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "La Redazione Milano",
+      "free": true,
+      "url": "https://dice.fm/event/6b2ab138fe354700011e84db",
       "source": "dice"
     },
     {
@@ -195,6 +208,20 @@
       "source": "dice"
     },
     {
+      "id": "dice-6b05ae4d9e57fd0001eab896",
+      "title": "il capodanno a mare",
+      "titleIt": "il capodanno a mare",
+      "start": "2026-12-31T22:30:00+01:00",
+      "end": "2027-01-01T04:30:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "mare culturale urbano - cascina torrette",
+      "free": false,
+      "priceFrom": 16.35,
+      "url": "https://dice.fm/event/6b05ae4d9e57fd0001eab896",
+      "source": "dice"
+    },
+    {
       "id": "dice-6b28123cb6bec100011d2f73",
       "title": "FEAT NEW YEAR PARTY",
       "titleIt": "FEAT NEW YEAR PARTY",
@@ -209,17 +236,17 @@
       "source": "dice"
     },
     {
-      "id": "dice-6b05ae4d9e57fd0001eab896",
-      "title": "il capodanno a mare",
-      "titleIt": "il capodanno a mare",
-      "start": "2026-12-31T22:30:00+01:00",
-      "end": "2027-01-01T04:30:00+01:00",
+      "id": "dice-6b16fe5ebd3fba0001cc3591",
+      "title": "Le Cannibale New Year’s Eve",
+      "titleIt": "Le Cannibale New Year’s Eve",
+      "start": "2026-12-31T23:00:00+01:00",
+      "end": "2027-01-01T06:30:00+01:00",
       "category": "music",
       "zone": "Milano",
-      "venue": "mare culturale urbano - cascina torrette",
+      "venue": "NAMA (indoor) ",
       "free": false,
-      "priceFrom": 16.35,
-      "url": "https://dice.fm/event/6b05ae4d9e57fd0001eab896",
+      "priceFrom": 21.8,
+      "url": "https://dice.fm/event/6b16fe5ebd3fba0001cc3591",
       "source": "dice"
     },
     {
@@ -246,22 +273,8 @@
       "zone": "Milano",
       "venue": "Super Club",
       "free": false,
-      "priceFrom": 25,
+      "priceFrom": 29,
       "url": "https://dice.fm/event/6b132a983e290900018b8fcc",
-      "source": "dice"
-    },
-    {
-      "id": "dice-6b16fe5ebd3fba0001cc3591",
-      "title": "Le Cannibale New Year’s Eve",
-      "titleIt": "Le Cannibale New Year’s Eve",
-      "start": "2026-12-31T23:00:00+01:00",
-      "end": "2027-01-01T06:30:00+01:00",
-      "category": "music",
-      "zone": "Milano",
-      "venue": "NAMA (indoor) ",
-      "free": false,
-      "priceFrom": 21.8,
-      "url": "https://dice.fm/event/6b16fe5ebd3fba0001cc3591",
       "source": "dice"
     },
     {
@@ -288,7 +301,7 @@
       "zone": "Milano",
       "venue": "APOLLO CLUB MILANO ",
       "free": false,
-      "priceFrom": 23,
+      "priceFrom": 29,
       "url": "https://dice.fm/event/6b25418d394fcb0001cc7b62",
       "source": "dice"
     },
@@ -387,6 +400,20 @@
       "free": false,
       "priceFrom": 25,
       "url": "https://dice.fm/event/6b082a9e3dc572000141ee3e",
+      "source": "dice"
+    },
+    {
+      "id": "dice-6b27eb484124e300015232b4",
+      "title": "SALEM GOTH NIGHT / Epiphany Party",
+      "titleIt": "SALEM GOTH NIGHT / Epiphany Party",
+      "start": "2027-01-05T23:00:00+01:00",
+      "end": "2027-01-06T04:30:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Black Hole",
+      "free": false,
+      "priceFrom": 10,
+      "url": "https://dice.fm/event/6b27eb484124e300015232b4",
       "source": "dice"
     }
   ]
