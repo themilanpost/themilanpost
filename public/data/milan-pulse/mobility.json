@@ -1,11 +1,77 @@
 {
-  "updatedAt": "2026-12-30T13:44:11.669Z",
+  "updatedAt": "2027-01-01T14:36:02.270Z",
   "source": "ATM Info Traffico RSS (English alerts)",
   "sourceUrl": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico",
   "live": true,
   "filter": "Alerts with official English translation on atm.it",
   "disclaimer": "Priority service changes from ATM — not live vehicle tracking. Use the ATM app for real-time departures.",
-  "fingerprint": "e3b0c44298fc1c14",
-  "lines": [],
-  "alerts": []
+  "fingerprint": "1a7fec8055cf5356",
+  "lines": [
+    {
+      "id": "T16",
+      "name": "Tram 16",
+      "status": "warning",
+      "note": "Tram 16: cambiamenti al servizio",
+      "noteEn": "Tram 16: service changes"
+    },
+    {
+      "id": "T49",
+      "name": "Tram 49",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite",
+      "noteEn": "Lines 16, 49, 64, 78, and 80 are diverted on football match days"
+    },
+    {
+      "id": "T64",
+      "name": "Tram 64",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite",
+      "noteEn": "Lines 16, 49, 64, 78, and 80 are diverted on football match days"
+    },
+    {
+      "id": "T78",
+      "name": "Tram 78",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite",
+      "noteEn": "Lines 16, 49, 64, 78, and 80 are diverted on football match days"
+    },
+    {
+      "id": "T80",
+      "name": "Tram 80",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite",
+      "noteEn": "Lines 16, 49, 64, 78, and 80 are diverted on football match days"
+    },
+    {
+      "id": "T98",
+      "name": "Tram 98",
+      "status": "warning",
+      "note": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite",
+      "noteEn": "Lines 16, 49, 64, 78, and 80 are diverted on football match days"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "eefc01fc166d",
+      "severity": "warning",
+      "titleIt": "Linee 16, 49, 64, 80, 78 e 98 deviano nei giorni delle partite",
+      "bodyIt": "Domenica 3 gennaio, alle 12:30 si gioca Inter - Sassuolo. Alcune linee cambiano servizio prima, durante e dopo la partita. Linea 16 Da due ore prima fino all’inizio della partita, i tram fanno capolinea a San Siro Stadio come al solito, ma saltano al fermata prima (quella di piazza Axum). Durante la partita i tram partono da via Dessié. A fine partita, per un’ora circa, i tram partono dal normale capolinea di San Siro Stadio, ma saltano la fermata dopo (quella di via Dessié). Linea 49 A partire da due ore prima fino al termine della partita , i bus deviano nelle due direzioni e saltano le ferm",
+      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/DeviazioniSanSiro.aspx",
+      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/footballmatchservice.aspx",
+      "pubDate": "Wed, 21 Feb 2024 18:10:06 GMT",
+      "titleEn": "Lines 16, 49, 64, 78, and 80 are diverted on football match days",
+      "bodyEn": "Some trams and buses will change service before, during and after the football match. From two hours before until the start of the match , trams to San Siro Stadio skip piazza Axum (Stadio Meazza) stop. During the match , they terminate at via Dessié. At the end of the match, for about an hour, trams to viale Molise skip the stop in via Dessié (San Siro Stadio M5). From two hours before the end of the match , buses are diverted in both directions and skip the stops between via Harar and via Morgantini. They run along via San Giusto, via Novara, and piazza Melozzo da Forlì. At the end of the ma"
+    },
+    {
+      "id": "57e7f2403540",
+      "severity": "warning",
+      "titleIt": "Tram 16: cambiamenti al servizio",
+      "bodyIt": "version Continuano i lavori del Comune di Milano e di MM per la costruzione della nuova corsia preferenziale dei filobus nella zona di viale Umbria e via Comelico. Inoltre, via Lamarmora è momentaneamente chiusa al traffico. Il 16 fa servizio tra San Siro e viale Molise. Devia tra Duomo e 5 Giornate. Tra Cadore e Monte Velino è sostituito dal bus B16 . Il 16 fa servizio tra San Siro e viale Molise. Devia tra Duomo e 5 Giornate Nelle due direzioni , i tram deviano tra piazza Cinque Giornate e via Mazzini (Duomo M1 M3). Saltano le fermate viale Monte Nero/via Spartaco, via Lamarmora, via Lamarmo",
+      "urlIt": "https://www.atm.it/it/ViaggiaConNoi/InfoTraffico/Pagine/Tram16deviaecambiacapolineadal31agosto.aspx",
+      "urlEn": "https://www.atm.it/en/ViaggiaConNoi/InfoTraffico/Pages/Tram16changeofservicefromAugust31.aspx",
+      "pubDate": "Fri, 28 Aug 2026 06:44:50 GMT",
+      "titleEn": "Tram 16: service changes",
+      "bodyEn": "There are road works for the construction of the new lane for trolleybuses in viale Umbria. Additionally, via Lamarmora is temporarily closed to traffic. Tram 16 runs between San Siro and viale Molise. It is diverted between Duomo and 5 Giornate. Between Cadore and Monte Velino, it is replaced by bus B16. In both directions , trams divert between piazza Cinque Giornate and via Mazzini (Duomo M1 M3). They skip the viale Monte Nero/via Spartaco, via Lamarmora, via Lamarmora/via Commenda, Crocetta M3, Sforza Policlinico M4, and Missori M3 stops. While on diversion, they stop on corso di Porta Vit"
+    }
+  ]
 }

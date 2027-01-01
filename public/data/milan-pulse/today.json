@@ -1,37 +1,156 @@
 {
-  "updatedAt": "2026-12-30T13:44:10.857Z",
+  "updatedAt": "2027-01-01T14:36:00.262Z",
   "live": true,
   "range": {
-    "from": "2026-12-30",
-    "to": "2026-12-30"
+    "from": "2027-01-01",
+    "to": "2027-01-01"
   },
   "sources": [
     {
       "id": "eventbrite",
       "label": "Eventbrite",
       "url": "https://www.eventbrite.com/d/italy--milano/events/",
-      "updatedAt": "2026-11-27T16:15:54.839Z"
+      "updatedAt": "2027-01-01T14:35:59.978Z"
     },
     {
       "id": "dice",
       "label": "DICE",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "updatedAt": "2026-12-30T13:44:10.857Z"
+      "updatedAt": "2027-01-01T14:36:00.262Z"
     }
   ],
-  "count": 1,
+  "count": 10,
   "events": [
     {
-      "id": "dice-6b297730fbbfe400010abebf",
-      "title": "hi-fi dining: global sound",
-      "titleIt": "hi-fi dining: global sound",
-      "start": "2026-12-30T19:00:00+01:00",
-      "end": "2026-12-31T01:00:00+01:00",
+      "id": "dice-6b241c5c83d6a00001a9fffe",
+      "title": "New Year's Eve Extended — Studionotte",
+      "titleIt": "New Year's Eve Extended — Studionotte",
+      "start": "2027-01-01T06:00:00+01:00",
+      "end": "2027-01-01T22:00:00+01:00",
       "category": "music",
       "zone": "Milano",
-      "venue": "Lost Bar",
-      "free": true,
-      "url": "https://dice.fm/event/6b297730fbbfe400010abebf",
+      "venue": "Studionotte",
+      "free": false,
+      "priceFrom": 20,
+      "url": "https://dice.fm/event/6b241c5c83d6a00001a9fffe",
+      "source": "dice"
+    },
+    {
+      "id": "eb-2007763003190",
+      "title": "Beerpong Tournament",
+      "titleIt": "Beerpong Tournament",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T20:00:00+01:00",
+      "category": "food",
+      "zone": "Milano",
+      "venue": "YellowSquare Milan",
+      "free": false,
+      "url": "https://www.eventbrite.it/e/beerpong-tournament-tickets-2007763003190",
+      "source": "eventbrite"
+    },
+    {
+      "id": "eb-1970344189511",
+      "title": "GIN EXPERIENCE",
+      "titleIt": "GIN EXPERIENCE",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T20:00:00+01:00",
+      "category": "food",
+      "zone": "Milano",
+      "venue": "Il Cairoli Bar & Restaurant",
+      "free": false,
+      "url": "https://www.eventbrite.it/e/gin-experience-tickets-1970344189511",
+      "source": "eventbrite"
+    },
+    {
+      "id": "eb-2006235473307",
+      "title": "Friday New Year Eve Party at Hollywood club, Free entrance + 2 Free drinks",
+      "titleIt": "Friday New Year Eve Party at Hollywood club, Free entrance + 2 Free drinks",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-02T20:00:00+01:00",
+      "category": "food",
+      "zone": "Milano",
+      "venue": "Hollywood Rythmoteque Milano",
+      "free": false,
+      "url": "https://www.eventbrite.com/e/friday-new-year-eve-party-at-hollywood-club-free-entrance-2-free-drinks-tickets-2006235473307",
+      "source": "eventbrite"
+    },
+    {
+      "id": "eb-2008216792486",
+      "title": "Coffee Social | 18-32 Only – Cordusio Edition",
+      "titleIt": "Coffee Social | 18-32 Only – Cordusio Edition",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T20:00:00+01:00",
+      "category": "food",
+      "zone": "Milano",
+      "venue": "Starbucks Reserve Roastery",
+      "free": false,
+      "url": "https://www.eventbrite.it/e/coffee-social-18-32-only-cordusio-edition-tickets-2008216792486",
+      "source": "eventbrite"
+    },
+    {
+      "id": "eb-2008216840630",
+      "title": "Aperitivo Social | 18-32 Only – Navigli Edition",
+      "titleIt": "Aperitivo Social | 18-32 Only – Navigli Edition",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T20:00:00+01:00",
+      "category": "food",
+      "zone": "Milano",
+      "venue": "Combo Bar & Restaurant",
+      "free": false,
+      "url": "https://www.eventbrite.it/e/aperitivo-social-18-32-only-navigli-edition-tickets-2008216840630",
+      "source": "eventbrite"
+    },
+    {
+      "id": "eb-2007968214984",
+      "title": "Riflessi sui Navigli Gioco fotografico all’ora blu a passo svelto",
+      "titleIt": "Riflessi sui Navigli Gioco fotografico all’ora blu a passo svelto",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T20:00:00+01:00",
+      "category": "culture",
+      "zone": "Milano",
+      "venue": "Arco di Porta Ticinese",
+      "free": false,
+      "url": "https://www.eventbrite.com/e/biglietti-riflessi-sui-navigli-gioco-fotografico-allora-blu-a-passo-svelto-2007968214984",
+      "source": "eventbrite"
+    },
+    {
+      "id": "eb-2004072024373",
+      "title": "Workshop di Pittura su Ceramica|Paint Your Own Pottery",
+      "titleIt": "Workshop di Pittura su Ceramica|Paint Your Own Pottery",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T20:00:00+01:00",
+      "category": "culture",
+      "zone": "Milano",
+      "venue": "Via Felice Casati, 26",
+      "free": false,
+      "url": "https://www.eventbrite.it/e/workshop-di-pittura-su-ceramicapaint-your-own-pottery-tickets-2004072024373",
+      "source": "eventbrite"
+    },
+    {
+      "id": "eb-2003818228262",
+      "title": "Piatti d'Artista",
+      "titleIt": "Piatti d'Artista",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T20:00:00+01:00",
+      "category": "culture",
+      "zone": "Milano",
+      "venue": "Via Fontana, 12",
+      "free": false,
+      "url": "https://www.eventbrite.com/e/biglietti-piatti-dartista-2003818228262",
+      "source": "eventbrite"
+    },
+    {
+      "id": "dice-6b327167a54468000100aad3",
+      "title": "Werwulf",
+      "titleIt": "Werwulf",
+      "start": "2027-01-01T20:20:00+01:00",
+      "end": "2027-01-01T22:30:00+01:00",
+      "category": "music",
+      "zone": "Milano",
+      "venue": "Cinema Beltrade",
+      "free": false,
+      "priceFrom": 7,
+      "url": "https://dice.fm/event/6b327167a54468000100aad3",
       "source": "dice"
     }
   ]
